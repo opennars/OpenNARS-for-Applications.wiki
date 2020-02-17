@@ -14,6 +14,8 @@ So
 
 ```<(|,a,b) --> M>.``` can be written as 
 
-```<(a | b) --> M>.```
+```<(a | b) --> M>.``` or even as
+
+```((a | b) --> M>.```
 
 Note: Spaces cannot be omitted.
