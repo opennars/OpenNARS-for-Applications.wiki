@@ -52,3 +52,11 @@ if for some reason there is a segfault, type the following to print the stacktra
 ```
 backtrace
 ```
+
+## Unused code:
+
+The following command helps to detects both unused code and methods which should probably be static (module specific):
+
+```
+./build -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--print-gc-sections
+```
