@@ -15,7 +15,8 @@ The Sequencer is responsible for multi-modal integration. It creates Spatial-Tem
 **Cycling Events queue:**
 
 This is the global attention buffer of the reasoner. It maintains a fixed capacity: items are ranked according to priority, and when a new item enters, the lowest priority item is evicted.
-For selection, the highest-priority items are retrieved, both for semantic inference and sensorimotor inference, the results then go back into the cycling events queue after having passed through concept memory.
+For selection, the highest-priority items are retrieved, both for semantic inference and sensorimotor inference, the retrieved items, and the inference results then go back into the cycling events queue after having passed through concept memory. Here, the item's priority decays on usage, but also decays in the queue, both decays are system parameters.
+
 
 **Sensorimotor Inference:**
 
@@ -34,6 +35,7 @@ As Inheritance can be seen as a way to describe objects in a universe of discous
 
 **Concept Memory:**
 
+The concept store of the system. Similar to the cycling events queue, it maintains a fixed capacity: but instead of being ranked by priority, items are ranked according to usefulness, and when a new item enters, the lowest useful item is evicted. Usefulness takes both the usage count and last usage time into account, to capture the long term quality of the item, but to give new items a chance as well.
 All events from the cycling events queue, both input and derived, that weren't evicted from the queue, arrive at this block. This block creates a concept node for each Inheritance statement, or activates it with the event priority if it already exists. It also performs revision of knowledge in the individual statement's concept. Additionally, it holds the implications which were formed by the sensorimotor component, which manifest as implication links between concepts. The activation of concepts allows the reasoner's inference to be contextual: only the beliefs of the highest priority concepts, which share a common term with the event selected from the event queue, or are temporally related through an implication link, will be retrieved for inference. The inference results produced (either semantic or sensorimotor inference), will be assigned a priority which takes the following into account:
 
 1. Belief concept priority (context)
