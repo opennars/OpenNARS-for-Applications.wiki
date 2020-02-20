@@ -10,7 +10,7 @@ The system allows for sensory input from multiple modalities. Each sensory chann
 
 **FIFO Sequencer:**
 
-The Sequencer is responsible for multi-modal integration. It mines for Spatial-Temporal patterns (compound events) among the events coming from the sensory channels, which it does by building both sequences and parallel conjunctions, dependent on their temporal distance.
+The Sequencer is responsible for multi-modal integration. It creates Spatial-Temporal patterns (compound events) from the events coming from the sensory channels, which it does by building both sequences and parallel conjunctions, dependent on their temporal distance.
 
 **Cycling Events queue:**
 
