@@ -35,10 +35,11 @@ As Inheritance can be seen as a way to describe objects in a universe of discous
 **Concept Memory:**
 
 All events from the cycling events queue, both input and derived, that weren't evicted from the queue, arrive at this block. This block creates a concept node for each Inheritance statement, or activates it with the event priority if it already exists. It also performs revision of knowledge in the individual statement's concept. Additionally, it holds the implications which were formed by the sensorimotor component, which manifest as implication links between concepts. The activation of concepts allows the reasoner's inference to be contextual: only the beliefs of the highest priority concepts, which share a common term with the event selected from the event queue, or are temporally related through an implication link, will be retrieved for inference. The inference results produced (either semantic or sensorimotor inference), will be assigned a priority which takes the following into account:
-belief's concepts priority(context)
-truth of the conclusion (truth)
-priority of the event which triggered the inference (Priority_child < Priority_parent)
-complexity of the result.
+
+1. Belief concept priority (context)
+2. Truth of the conclusion (truth)
+3. Priority of the event which triggered the inference (Priority_child < Priority_parent)
+4. Complexity of the result
 
 
 
