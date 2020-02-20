@@ -30,7 +30,7 @@ This component is responsible for temporal and procedural reasoning, it uses NAL
 
 All declarative reasoning NAL1-6 happens here. 
 
-As Inheritance can be seen as a way to describe objects in a universe of discouse, the related inference helps the reasoner to categorize events, and to refine these categorizations with further experience. Ultimately this component also allows the reasoner to learn and use arbitrary relations, to interpret situations in richer ways and find crucial commonalities and differences between all sorts of things. Also, due to the descriptive power of NAL and its experience-grounded semantics, semi-natural communication with the reasoner becomes possible, and high-level knowledge can directly be communicated. This is even the case when the meaning of some terms is not yet clear to the reasoner and needs to be enriched to become more useful.
+As Inheritance can be seen as a way to describe objects in a universe of discouse, the related inference helps the reasoner to categorize events, and to refine these categorizations with further experience. Ultimately this allows the reasoner to learn and use arbitrary relations, to interpret situations in richer ways and find crucial commonalities and differences between all sorts of things. Also, due to the descriptive power of NAL and its experience-grounded semantics, semi-natural communication with the reasoner becomes possible, and high-level knowledge can directly be communicated. This is the case even when the meaning of some terms is not yet clear and needs to be enriched to become more useful.
 
 **Concept Memory:**
 
