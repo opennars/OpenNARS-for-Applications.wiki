@@ -6,7 +6,7 @@ Welcome to the OpenNARS-for-Applications wiki!
 
 **Sensory Channels:**
 
-The system allows for sensory input from multiple modalities. Each sensory channel essentially converts sensory signals to Narsese. Dependent on the nature of the modality, its internals may vary. As an example for application purposes, a Vision Channel could consist of a Multi-Class Multi-Object Tracking for the detection and tracking of instances and their type, and an encoder which converts the output into: The instances which were detected in the current moment, their type, visual properties, and spatial relationships among the instances.
+The system allows for sensory input from multiple modalities. Each sensory channel essentially converts sensory signals to Narsese. Dependent on the nature of the modality, its internals may vary. As an example for application purposes, a Vision Channel could consist of a Multi-Class Multi-Object Tracker for the detection and tracking of instances and their type, and an encoder which converts the output into: The instances which were detected in the current moment, their type, visual properties, and spatial relationships among the instances.
 
 **FIFO Sequencer:**
 
@@ -15,7 +15,7 @@ The Sequencer is responsible for multi-modal integration. It mines for Spatial-T
 **Cycling Events queue:**
 
 The global attention buffer of the system. It maintains a fixed capacity: items are ranked according to priority, and when a new item enters, the lowest priority item is evicted.
-For selection, the highest-priority items are retrieved, both for semantic inference and sensorimotor inference, which results are going back into the cycling events queue after they went through concept memory.
+For selection, the highest-priority items are retrieved, both for semantic inference and sensorimotor inference, which results are going back into the cycling events queue.
 
 **Sensorimotor Inference:**
 
