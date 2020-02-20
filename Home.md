@@ -14,7 +14,7 @@ The Sequencer is responsible for multi-modal integration. It mines for Spatial-T
 
 **Cycling Events queue:**
 
-The global attention buffer of the system. It maintains a fixed capacity: items are ranked according to priority, and when a new item enters, the lowest priority item is evicted.
+The global attention buffer of the reasoner. It maintains a fixed capacity: items are ranked according to priority, and when a new item enters, the lowest priority item is evicted.
 For selection, the highest-priority items are retrieved, both for semantic inference and sensorimotor inference, which results are going back into the cycling events queue.
 
 **Sensorimotor Inference:**
