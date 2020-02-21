@@ -6,7 +6,7 @@ The following diagram shows the high level architecture of the reasoner with the
 
 The Data dependencies between data types is shown in the following diagram:
 
-![image](https://user-images.githubusercontent.com/10548679/75050050-25567380-54c3-11ea-9eac-8f8183e92081.png)
+![image](https://user-images.githubusercontent.com/10548679/75058738-766e6380-54d3-11ea-9b3b-293f5039c2ab.png)
 
 **Sensory Channels:**
 
