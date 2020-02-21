@@ -1,6 +1,6 @@
 Welcome to the OpenNARS-for-Applications wiki!
 
-The following diagram shows the high architecture of the system with the input sequencing and the two inference cycles; Procedural and semantic:
+The following diagram shows the high level architecture of the reasoner with the input sequencing and the two inference cycles; Procedural and Semantic:
 
 ![image](https://user-images.githubusercontent.com/10548679/75030647-7737d300-549c-11ea-8cca-911d4408a5e6.png)
 
