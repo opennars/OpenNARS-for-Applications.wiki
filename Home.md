@@ -2,7 +2,7 @@ Welcome to the OpenNARS-for-Applications wiki!
 
 ![image](https://user-images.githubusercontent.com/10548679/75030647-7737d300-549c-11ea-8cca-911d4408a5e6.png)
 
-![image](https://user-images.githubusercontent.com/10548679/75049372-fab7eb00-54c1-11ea-8cdc-eab0a9e94fb0.png)
+![image](https://user-images.githubusercontent.com/10548679/75049789-acefb280-54c2-11ea-9901-2d806315391d.png)
 
 **Sensory Channels:**
 
