@@ -4,6 +4,10 @@ Welcome to the OpenNARS-for-Applications wiki!
 
 ![image](https://user-images.githubusercontent.com/10548679/75030647-7737d300-549c-11ea-8cca-911d4408a5e6.png)
 
+**Data Structure Dependency:**
+![image](https://user-images.githubusercontent.com/10548679/75049372-fab7eb00-54c1-11ea-8cdc-eab0a9e94fb0.png)
+
+
 **Sensory Channels:**
 
 The reasoner allows for sensory input from multiple modalities. Each sensory channel essentially converts sensory signals to Narsese. Dependent on the nature of the modality, its internals may vary. As an example for application purposes, a Vision Channel could consist of a Multi-Class Multi-Object Tracker for the detection and tracking of instances and their type, and an encoder which converts the output into: The instances which were detected in the current moment, their type, visual properties, and spatial relationships among the instances.
