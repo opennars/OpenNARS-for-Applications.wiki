@@ -15,26 +15,26 @@ Answer ratio = 0.8
 Narsese integration tests successful!
 
 Q&A metrics for test ./examples/english/story3.english
-Average answer time = 51.5
+Average answer time = 51.0
 Average answer confidence = 0.5894055
-Combined loss = 21.14561675
+Combined loss = 20.940319499999998
 
 Q&A metrics for test ./examples/english/story2.english
-Average answer time = 512.0
+Average answer time = 514.0
 Average answer confidence = 0.596314
-Combined loss = 206.687232
+Combined loss = 207.49460399999998
 
 Q&A metrics for test ./examples/english/story1.english
-Average answer time = 26.0
-Average answer confidence = 0.5481845
-Combined loss = 11.747203
+Average answer time = 27.5
+Average answer confidence = 0.597363
+Combined loss = 11.0725175
 
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 196.5
-Average answer confidence = 0.5779679999999999
-Combined loss = 82.92928800000001
+Average answer time = 197.5
+Average answer confidence = 0.5943608333333333
+Combined loss = 80.11373541666667
 
 Q&A answer rate global
 Total questions = 35.0
