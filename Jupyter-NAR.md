@@ -2,7 +2,7 @@ For scientific experiments, Python in combination with Jupyter notebooks is a go
 
 OpenNARS for Applications can easily be hooked up to a Jupyter Notebook, just include the NAR binary (and Cygwin1.dll on Windows) into the project directory:
 
-![Jupyter NAR](https://user-images.githubusercontent.com/8284677/75100096-7041bb00-5597-11ea-9032-5f8b6454667e.png)
+![Jupyter NAR](https://user-images.githubusercontent.com/8284677/75100266-65882580-5599-11ea-8211-ca38c61d79b6.png)
 
 
 **Connection with NARS, plus a way to add input to the system**
