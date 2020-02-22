@@ -42,9 +42,9 @@ Correctly answered ones = 31.0
 Answer ratio = 0.8857142857142857
 
 Now running procedure learning examples for 10K iterations each:
-Pong metrics: Hits=488 misses=97 ratio=0.834188 time=29538
-Pong2 metrics: Hits=159 misses=187 ratio=0.459538 time=15005
-Alien metrics: shots=1804 hits=1754 ratio=0.972284 time=16742
+Pong metrics: Hits=498 misses=85 ratio=0.854202 time=29586
+Pong2 metrics: Hits=311 misses=31 ratio=0.909357 time=15157
+Alien metrics: shots=1772 hits=1703 ratio=0.961061 time=16688
 
 Procedure learning metrics done
 ```
