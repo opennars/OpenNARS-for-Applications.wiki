@@ -5,7 +5,7 @@ OpenNARS for Applications can easily be hooked up to a Jupyter Notebook, just in
 ![Jupyter NAR](https://user-images.githubusercontent.com/8284677/75100096-7041bb00-5597-11ea-9032-5f8b6454667e.png)
 
 
-Connection with NARS, plus a way to add input to the system
+**Connection with NARS, plus a way to add input to the system**
 
 ```
 from subprocess import Popen, PIPE, STDOUT
@@ -22,7 +22,7 @@ def NAR_AddInput(narsese):
     NAR.stdin.write(narsese + "\n")
 ```
 
-Example usage
+**Example usage**
 
 ```
 NAR_AddInput("<a --> b>.")
@@ -30,7 +30,7 @@ NAR_AddInput("<b --> c>.")
 NAR_AddInput("<a --> c>?")
 ```
 
-Abort connection with NARS
+**Abort connection with NARS**
 
 ```
 Running = False 
