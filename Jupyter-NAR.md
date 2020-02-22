@@ -17,7 +17,7 @@ def output_thread():
     Running = True
     while Running:
         print(NAR.stdout.readline().decode('UTF-8'))
-threading.Thread(target=receive_thread).start()
+threading.Thread(target=output_thread).start()
 def NAR_AddInput(narsese):
     NAR.stdin.write(narsese + "\n")
 ```
