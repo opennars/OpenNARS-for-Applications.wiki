@@ -5,11 +5,8 @@
 ./NAR UDPNAR 127.0.0.1 50000 100000 true
 ```
 
-Now any client can send Narsese to this instance. Example with nc:
-
-```
-printf '<a --> b>.\0' | nc -u 127.0.0.1 50000
-```
+Now any client can send Narsese to this instance. 
+Examples:
 
 **Python:**
 
