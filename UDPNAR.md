@@ -29,5 +29,5 @@ printf "$1\0" | nc -w 1 -u 127.0.0.1 50000 &
 
 Example.sh:
 ```
-sh NAR_AddInput.sh '<(*,toothbrush,plastic) --> made_of>. :|:'
+sh NAR_AddInput.sh '<a --> b>. :|:'
 ```
