@@ -17,7 +17,7 @@ sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 def NAR_AddInput(input):
     sock.sendto((input+'\0').encode(), ("127.0.0.1", 50000))
 
-NAR_AddInput("<(*,toothbrush,plastic) --> made_of>. :|:")
+NAR_AddInput("<a --> b>. :|:")
 ```
 
 **Bash:**
