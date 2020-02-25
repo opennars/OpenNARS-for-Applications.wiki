@@ -11,7 +11,7 @@ Now any client can send Narsese to this instance. Example with nc:
 printf '<a --> b>.\0' | nc -u 127.0.0.1 50000
 ```
 
-Example with Python:
+**Python:**
 
 ```
 import socket
@@ -24,7 +24,7 @@ def NAR_AddInput(input):
 NAR_AddInput("<(*,toothbrush,plastic) --> made_of>. :|:")
 ```
 
-Example with Bash:
+**Bash:**
 
 NAR_AddInput.sh:
 ```
