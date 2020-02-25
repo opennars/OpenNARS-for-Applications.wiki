@@ -23,3 +23,15 @@ def NAR_AddInput(input):
 
 NAR_AddInput("<(*,toothbrush,plastic) --> made_of>. :|:")
 ```
+
+Example with Bash:
+
+NAR_AddInput.sh:
+```
+printf "$1\0" | nc -w 1 -u 127.0.0.1 50000 &
+```
+
+Example.sh:
+```
+sh NAR_AddInput.sh '<(*,toothbrush,plastic) --> made_of>. :|:'
+```
