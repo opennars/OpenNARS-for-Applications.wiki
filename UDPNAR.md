@@ -1,4 +1,4 @@
-Start the UDPNAR with:
+**Start the UDPNAR with:**
 
 ```
 ./NAR UDPNAR IP PORT timestep(ns per cycle) printDerivations
