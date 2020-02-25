@@ -8,7 +8,7 @@ Start the UDPNAR with:
 Now any client can send Narsese to this instance. Example with nc:
 
 ```
-echo "<a --> b>." | nc -u 127.0.0.1 50000
+printf '<a --> b>.\0' | nc -u 127.0.0.1 50000
 ```
 
 Example with Python:
