@@ -1,7 +1,7 @@
 Start the UDPNAR with:
 
 ```
-Description: /NAR UDPNAR IP PORT timestep(ns per cycle) printDerivations
+./NAR UDPNAR IP PORT timestep(ns per cycle) printDerivations
 ./NAR UDPNAR 127.0.0.1 50000 100000 true
 ```
 
