@@ -37,14 +37,14 @@ Average answer confidence = 0.615384
 Combined loss = 79.423204
 
 Q&A answer rate global
-Total questions = 35.0
-Correctly answered ones = 31.0
-Answer ratio = 0.8857142857142857
+Total questions = 37.0
+Correctly answered ones = 33.0
+Answer ratio = 0.8918918918918919
 
 Now running procedure learning examples for 10K iterations each:
-Pong metrics: Hits=498 misses=85 ratio=0.854202 time=29586
-Pong2 metrics: Hits=312 misses=30 ratio=0.912281 time=15158
-Alien metrics: shots=1807 hits=1782 ratio=0.986165 time=16767
+Pong metrics: Hits=489 misses=95 ratio=0.837329 time=29547
+Pong2 metrics: Hits=326 misses=19 ratio=0.944928 time=15172
+Alien metrics: shots=1812 hits=1780 ratio=0.982340 time=16766
 
 Procedure learning metrics done
 ```
