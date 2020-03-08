@@ -7,5 +7,5 @@ python3 toothbrush_demo.py --verbose
 python3 toothbrush_demo.py --iterations 20
 ```
 
-**IRC interface**
+**IRC interface** \
 Run via irc_nar.py, needs Python 2.
