@@ -7,12 +7,27 @@ System tests successful!
 
 Now running Q&A experiments:
 
+Q&A metrics for test ./examples/nal/school.nal
+Average answer time = 140.5
+Average answer confidence = 0.22967900000000002
+Combined loss = 108.2301005
+
+Q&A metrics for test ./examples/nal/symmetry.nal
+Average answer time = 5125.0
+Average answer confidence = 0.866876
+Combined loss = 682.2605000000001
+
 Q&A stress test results for test ./examples/nal/example1.nal
 Total questions = 20.0
 Correctly answered ones = 16.0
 Answer ratio = 0.8
 
 Narsese integration tests successful!
+
+Q&A metrics for test ./examples/english/story3.english
+Average answer time = 57.5
+Average answer confidence = 0.5894055
+Combined loss = 23.60918375
 
 Q&A metrics for test ./examples/english/story2.english
 Average answer time = 534.5
@@ -24,22 +39,17 @@ Average answer time = 27.5
 Average answer confidence = 0.597363
 Combined loss = 11.0725175
 
-Q&A metrics for test ./examples/english/story3.english
-Average answer time = 57.5
-Average answer confidence = 0.5894055
-Combined loss = 23.60918375
-
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 206.5
-Average answer confidence = 0.615384
-Combined loss = 79.423204
+Average answer time = 738.3333333333334
+Average answer confidence = 0.5576153333333334
+Combined loss = 326.62734555555556
 
 Q&A answer rate global
-Total questions = 37.0
-Correctly answered ones = 33.0
-Answer ratio = 0.8918918918918919
+Total questions = 47.0
+Correctly answered ones = 43.0
+Answer ratio = 0.9148936170212766
 
 Now running procedure learning examples for 10K iterations each:
 Pong metrics: Hits=489 misses=95 ratio=0.837329 time=29547
