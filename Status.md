@@ -13,7 +13,7 @@ TODO for v0.8.3:
 - getting rid of the unique atom amount restriction altogether, meaning there doesn't need to be a finite input "term alphabet" anymore, even though 65K is enough for all the practical purposes we had so far. This will be done efficiently using a form of reference counting according to [InfiniteAtoms.pdf](https://github.com/opennars/OpenNARS-for-Applications/wiki/InfiniteAtoms.pdf)
 - more efficient goal handling by making sure these events go through cycling events queue as well.
 - potentially more efficient prediction handling
-
+- Remove need for implication terms in concept implication table
 - Upload Wiki according to the system architecture publication once it's through review.
 
 Future TODO:
