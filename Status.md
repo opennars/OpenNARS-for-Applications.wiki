@@ -20,9 +20,10 @@ TODO for v0.8.3:
 - more efficient goal handling by making sure these events go through cycling events queue as well.
 - potentially more efficient prediction handling
 - Remove need for implication terms in concept implication table
-- Upload Wiki according to the system architecture publication once it's through review.
 
 Future TODO:
+
+- Upload Wiki according to the system architecture publication once it's through review.
 
 - More NAL features will be added incrementally in the following releases.
 
