@@ -4,7 +4,12 @@ Done:
 
 Immediate TODO v0.8.2:
 
-- Finishing v0.8.2 release which introduces ability to send metrics to a Graphite server, additional structural inference rules, lifting 256 unique atomic term input limit to 65K, improved forgetting, support for user statements marked with :@: not to be forgotten.
+- Finishing v0.8.2 release
+- ability to send metrics to a Graphite server (done)
+- additional structural inference rules (done)
+- lifting 256 unique atomic term input limit to 65K (done)
+- improved forgetting and operation handling (done)
+- support for user statements marked with :@: not to be forgotten.
 
 TODO for v0.8.3: 
 
