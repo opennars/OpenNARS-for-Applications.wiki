@@ -8,7 +8,7 @@ Immediate TODO v0.8.2:
 - ability to send metrics to a Graphite server (done)
 - additional structural inference rules (done)
 - lifting 256 unique atomic term input limit to 65K (done)
-- improved forgetting and operation handling (done)
+- improved operation handling (done)
 - support for user statements marked with :@: not to be forgotten. (done)
 - UDPNAR wrapping Shell functionality, thus it now accepts the same commands as well (done)
 - more impressive decision making experiments (done)
