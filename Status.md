@@ -2,7 +2,19 @@ Done:
 
 - NAL 1-8 reasoning supported, and the corresponding Narsese.
 
-TODO:
+Immediate TODO v0.8.2:
+
+- Finishing v0.8.2 release which introduces ability to send metrics to a Graphite server, lifting 256 unique atomic term input limit to 65K, improved forgetting, support for user statements marked with :@: not to be forgotten.
+
+TODO for v0.8.3: 
+
+- it will include getting rid of the unique atom amount restriction altogether, meaning there doesn't need to be a finite input "term alphabet" anymore, even though 65K is easily enough for practical purposes. This will be done efficiently using a form of reference counting according to [InfiniteAtoms.pdf](https://github.com/opennars/OpenNARS-for-Applications/wiki/InfiniteAtoms.pdf)
+
+- more efficient goal handling by making sure these events go through cycling events queue as well.
+
+- Upload Wiki according to the system architecture publication once it's through review.
+
+Future TODO:
 
 - More NAL features will be added incrementally in the following releases.
 
