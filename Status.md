@@ -2,17 +2,6 @@ Done:
 
 - NAL 1-8 reasoning supported, and the corresponding Narsese.
 
-Immediate TODO v0.8.2:
-
-- Finishing v0.8.2 release (TODO)
-- ability to send metrics to a Graphite server (done)
-- additional structural inference rules (done)
-- lifting 256 unique atomic term input limit to 65K (done)
-- improved operation handling (done)
-- support for user statements marked with :@: not to be forgotten. (done)
-- UDPNAR wrapping Shell functionality, thus it now accepts the same commands as well (done)
-- more impressive decision making experiments (done)
-
 TODO for v0.8.3: 
 
 - make HashTable generic as we will need it at different places as well
@@ -21,6 +10,7 @@ TODO for v0.8.3:
 - more efficient goal handling by making sure these events go through cycling events queue as well.
 - potentially more efficient prediction handling
 - Remove need for implication terms in concept implication table
+- Explore lockfree datastructures further to make multithreading more effective
 
 Future TODO:
 
