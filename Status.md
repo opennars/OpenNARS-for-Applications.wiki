@@ -4,8 +4,8 @@ Done:
 
 TODO for v0.8.3: 
 
-- make HashTable generic as we will need it at different places as well (done)
-- add Hashtable for Narsese_atomNames array so that the parser doesn't need to search for atoms (0.5ms with 64K) (done)
+- make HashTable generic as we will need it at different places as well (**done**)
+- add Hashtable for Narsese_atomNames array so that the parser doesn't need to search for atoms (0.5ms with 64K) (**done**)
 - getting rid of the unique atom amount restriction altogether, meaning there doesn't need to be a finite input "term alphabet" anymore, even though 65K is enough for all the practical purposes we had so far. This will be done efficiently using a form of reference counting according to [InfiniteAtoms.pdf](https://github.com/opennars/OpenNARS-for-Applications/wiki/InfiniteAtoms.pdf)
 - more efficient goal handling by making sure these events go through cycling events queue as well.
 - potentially more efficient prediction handling
