@@ -26,7 +26,8 @@ In short:\
 Input: Events from the sensory channels\
 Function: Multi-modal integration which in each moment takes 1 piece from each modality into one ore a few composite events.\
 Output: Temporal sequences (which are also events) of the formed multi-modal composite events from length 1 to a small max. value.\
-Eviction: Only the newest k composite events are kept, simple first-in, first-out principle, hence the name.
+Eviction: Only the newest k composite events are kept, simple first-in, first-out principle, hence the name.\
+Code: FIFO, Cycle
 
 **Cycling Events queue:**
 
@@ -36,9 +37,9 @@ For selection, the highest-priority items are retrieved, both for semantic infer
 In short:\
 Input: Events coming from FIFO Sequencer, Semantic Inference, and Sensorimotor Inference\
 Function: Attention control point, it can also be seen as the short-term memory.\
-Output: Sampled events\
-Eviction: Only the m highest-priority events are kept, where priority decays over time via a global durability value.
-
+Output: Samples the highest priority event\
+Eviction: Only the m highest-priority events are kept, where priority decays over time via a global durability value.\
+Code: PriorityQueue, Cycle
 
 **Sensorimotor Inference:**
 
@@ -52,7 +53,8 @@ This component is responsible for temporal and procedural reasoning, it uses NAL
 In short:\
 Input: Events&implications from Concept Memory\
 Function: Implication formation and usage. For belief events, build implications via Induction, and use the event together with implications to make predictions via Deduction. For goal events on the other hand, the operation associated to the implication candidate which leads to the derivation of the highest desire value expectation goal above decision threshold (precondition fulfilled enough, implication truth value high enough), gets executed. Additionally, if it's below decision threshold, the preconditions of the implication candidates are derived goals (also via Deduction) to be passed on to Cycling Events Queue.\
-Output: Derived subgoals, operation executions leading to feedback, and predicted events.
+Output: Derived subgoals, operation executions leading to feedback, and predicted events.\
+Code: Inference, Cycle
 
 **Semantic Inference:**
 
@@ -64,6 +66,7 @@ In short:\
 Input: Events&Beliefs from Concept Memory\
 Function: General declarative reasoning by applying NAL1-6 inference rules to the received event and belief.\
 Output: Derived events of various kind to be passed on to Cycling Events Queue.\
+Code: NAL, RuleTable, Cycle
 
 **Concept Memory:**
 
@@ -79,6 +82,7 @@ In short:\
 Input: Events from cycling events queue\
 Function: Build concepts based on incoming events (can be seen as long-term memory), and match incoming events to a max. number of semantically or temporally related highest-priority concepts\
 Output: The beliefs/implications in the matched concepts are passed on, together with the event, to Semantic Inference/Sensorimotor Inference.\
-Eviction: Only the n most useful concepts are kept, where usefulness is a function of use count and last used time.
+Eviction: Only the n most useful concepts are kept, where usefulness is a function of use count and last used time.\
+Code: PriorityQueue, Memory, Cycle
 
 
