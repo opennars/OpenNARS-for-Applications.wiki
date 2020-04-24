@@ -25,7 +25,7 @@ The Sequencer is responsible for multi-modal integration. It creates Spatial-Tem
 **Function:** Multi-modal integration which in each moment takes 1 piece from each modality into one ore a few composite events.\
 **Output:** Temporal sequences (which are also events) of the formed multi-modal composite events from length 1 to a small max. value.\
 **Eviction:** Only the newest k composite events are kept, simple first-in, first-out principle, hence the name.\
-Code: FIFO, Cycle
+**Code**: FIFO, Cycle
 
 ## Cycling Events queue:
 
