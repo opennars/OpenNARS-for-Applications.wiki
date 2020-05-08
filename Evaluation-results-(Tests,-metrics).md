@@ -1,7 +1,7 @@
 Current state, master:
 
 ```
-tc@box:~/OpenNARS-for-Applications$ python3.6 evaluation.py 
+tc@box:~/OpenNARS-for-Applications$ python3 evaluation.py 
 <<NAR Follow test successful goods=542 bads=42 ratio=0.928082
 
 System tests successful!
@@ -23,7 +23,17 @@ Total questions = 20.0
 Correctly answered ones = 16.0
 Answer ratio = 0.8
 
+Q&A metrics for test ./examples/nal/asthma.nal
+Average answer time = 242.75
+Average answer confidence = 0.7416662500000001
+Combined loss = 62.71051781249998
+
 Narsese integration tests successful!
+
+Q&A metrics for test ./examples/english/story1.english
+Average answer time = 38.5
+Average answer confidence = 0.597363
+Combined loss = 15.5015245
 
 Q&A metrics for test ./examples/english/story3.english
 Average answer time = 82.5
@@ -35,22 +45,17 @@ Average answer time = 515.0
 Average answer confidence = 0.596314
 Combined loss = 207.89829
 
-Q&A metrics for test ./examples/english/story1.english
-Average answer time = 38.5
-Average answer confidence = 0.597363
-Combined loss = 15.5015245
-
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 1075.3333333333333
-Average answer confidence = 0.5441336666666667
-Combined loss = 490.2082637777777
+Average answer time = 819.1538461538462
+Average answer confidence = 0.6049129230769231
+Combined loss = 323.6370986272189
 
 Q&A answer rate global
-Total questions = 47.0
-Correctly answered ones = 43.0
-Answer ratio = 0.9148936170212766
+Total questions = 51.0
+Correctly answered ones = 47.0
+Answer ratio = 0.9215686274509803
 
 Now running procedure learning examples for 10K iterations each:
 Pong metrics: Hits=482 misses=99 ratio=0.829604 time=29473
