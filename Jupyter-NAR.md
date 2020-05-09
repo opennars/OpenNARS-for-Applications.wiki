@@ -26,7 +26,7 @@ def NAR_AddInput(narsese):
 ```
 import pexpect
 import threading, time
-NAR = pexpect.spawn('./NAR shell')
+NAR = pexpect.spawn('NAR shell')
 NAR.sendline("*volume=0")
 def output_thread():
     global Running
