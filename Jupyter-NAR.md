@@ -22,6 +22,22 @@ def NAR_AddInput(narsese):
     NAR.stdin.write(narsese + "\n")
 ```
 
+**Python3 version**
+```
+import pexpect
+import threading, time
+NAR = pexpect.spawn('./NAR shell')
+NAR.sendline("*volume=0")
+def output_thread():
+    global Running
+    Running = True
+    while Running:
+        print(NAR.readline().strip())
+threading.Thread(target=output_thread).start()
+def NAR_AddInput(narsese):
+    NAR.sendline(narsese)
+```
+
 **Example usage**
 
 ```
