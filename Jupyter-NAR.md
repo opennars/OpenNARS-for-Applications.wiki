@@ -60,13 +60,13 @@ NAR = pexpect.spawn('./NAR shell')
 def NAR_GetOutput():
     NAR.sendline("0")
     NAR.expect("done with 0 additional inference steps.")
-    return "\n".join([a.strip().decode("utf-8") for a in NAR.before.split(b'\n')][3:-3])
+    return "\n".join([a.strip().decode("utf-8") for a in NAR.before.split(b'\n')][2:-3])
 def NAR_AddInput(narsese):
     NAR.sendline(narsese)
     return NAR_GetOutput()
 NAR_AddInput("*volume=100")
 
-print(NAR_AddInput("<a --> b>.\n"))
-print(NAR_AddInput("<b --> c>.\n"))
+print(NAR_AddInput("<a --> b>."))
+print(NAR_AddInput("<b --> c>."))
 ```
 
