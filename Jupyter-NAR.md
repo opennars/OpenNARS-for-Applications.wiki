@@ -73,3 +73,28 @@ print(NAR_AddInput("<b --> c>."))
 NAR_Exit()
 ```
 
+**Python3 with structured output
+import pexpect
+NAR = pexpect.spawn('./NAR shell')
+def NAR_GetOutput():
+    NAR.sendline("0")
+    NAR.expect("done with 0 additional inference steps.")
+    lines = [a.strip().decode("utf-8") for a in NAR.before.split(b'\n')][2:-3]
+    executions = [l for l in lines if l.startswith('^')]
+    inputs = [l.split("Input: ")[1] for l in lines if l.startswith('Input:')]
+    derivations = [l.split("Derived: ")[1] for l in lines if l.startswith('Derived:')]
+    answers = [l.split("Answer: ")[1] for l in lines if l.startswith('Answer:')]
+    return {"input": inputs, "derivations": derivations, "answers": answers, "executions": executions}
+def NAR_AddInput(narsese):
+    NAR.sendline(narsese)
+    return NAR_GetOutput()
+def NAR_Exit():
+    NAR.sendline("quit")
+NAR_AddInput("*volume=100")
+
+print(NAR_AddInput("<a --> b>."))
+print(NAR_AddInput("<b --> c>."))
+print(NAR_AddInput("<a --> c>?"))
+NAR_Exit()
+
+
