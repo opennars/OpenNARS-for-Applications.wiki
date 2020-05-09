@@ -73,7 +73,7 @@ print(NAR_AddInput("<b --> c>."))
 NAR_Exit()
 ```
 
-**Python3 with structured output
+**Python3 with structured output**
 
 ```
 import pexpect
