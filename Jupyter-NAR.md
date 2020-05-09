@@ -74,6 +74,8 @@ NAR_Exit()
 ```
 
 **Python3 with structured output
+
+```
 import pexpect
 NAR = pexpect.spawn('./NAR shell')
 def NAR_GetOutput():
@@ -96,5 +98,5 @@ print(NAR_AddInput("<a --> b>."))
 print(NAR_AddInput("<b --> c>."))
 print(NAR_AddInput("<a --> c>?"))
 NAR_Exit()
-
+```
 
