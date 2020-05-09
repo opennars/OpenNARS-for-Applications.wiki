@@ -64,9 +64,12 @@ def NAR_GetOutput():
 def NAR_AddInput(narsese):
     NAR.sendline(narsese)
     return NAR_GetOutput()
+def NAR_Exit():
+    NAR.sendline("quit")
 NAR_AddInput("*volume=100")
 
 print(NAR_AddInput("<a --> b>."))
 print(NAR_AddInput("<b --> c>."))
+NAR_Exit()
 ```
 
