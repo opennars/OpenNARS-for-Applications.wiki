@@ -2,7 +2,7 @@ Current state, master:
 
 ```
 tc@box:~/OpenNARS-for-Applications$ python3 evaluation.py 
-<<NAR Follow test successful goods=542 bads=42 ratio=0.928082
+<<NAR Follow test successful goods=506 bads=6 ratio=0.988281
 
 System tests successful!
 
@@ -30,11 +30,6 @@ Combined loss = 62.71051781249998
 
 Narsese integration tests successful!
 
-Q&A metrics for test ./examples/english/story1.english
-Average answer time = 38.5
-Average answer confidence = 0.597363
-Combined loss = 15.5015245
-
 Q&A metrics for test ./examples/english/story3.english
 Average answer time = 82.5
 Average answer confidence = 0.5894055
@@ -44,6 +39,11 @@ Q&A metrics for test ./examples/english/story2.english
 Average answer time = 515.0
 Average answer confidence = 0.596314
 Combined loss = 207.89829
+
+Q&A metrics for test ./examples/english/story1.english
+Average answer time = 38.5
+Average answer confidence = 0.597363
+Combined loss = 15.5015245
 
 English integration tests successful!
 
@@ -58,9 +58,11 @@ Correctly answered ones = 47.0
 Answer ratio = 0.9215686274509803
 
 Now running procedure learning examples for 10K iterations each:
-Pong metrics: Hits=482 misses=99 ratio=0.829604 time=29473
-Pong2 metrics: Hits=307 misses=33 ratio=0.902941 time=15061
-Alien metrics: shots=1230 hits=1147 ratio=0.932520 time=14572
+Pong metrics: Hits=434 misses=134 ratio=0.764085 time=29232
+Pong2 metrics: Hits=302 misses=43 ratio=0.875362 time=15281
+Alien metrics: shots=1702 hits=1668 ratio=0.980024 time=16508
+Cartpole metrics: successes=9478.000000, failures=558.000000, ratio=0.944400
+Robot metrics: time=650 moves=157 move_success_ratio=0.241538 eaten=22 time=2018
 
 Procedure learning metrics done
 ```
