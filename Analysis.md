@@ -10,7 +10,9 @@ Priority of the concepts, again after example1.nal has been processed:
 
 ![Concept priority histogram](https://user-images.githubusercontent.com/8284677/83151939-bbb2ba80-a0ec-11ea-8e9b-864cfd3505e5.png)
 
-The pattern is even stronger for concept priority, which is expected as only a small amount of concepts should be in the attentional focus in the current moment, meaning high-priority concepts are the exception and allow the system to control its resources quite precisely:
+The pattern is even stronger for concept priority, which is expected as only a small amount of concepts should be in the attentional focus in the current moment, meaning high-priority concepts are the exception and allow the system to control its resources quite precisely.
+
+Let's look at the average numbers:
 
 ```
 Average priority: 5.664062500000024e-08
