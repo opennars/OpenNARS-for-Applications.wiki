@@ -1,10 +1,12 @@
 This page summarizes insights gained from analysis.py which is for analyzing the inference control dynamics.
 
-Concept use count histogram after example1.nal:
+Concept use count histogram after example1.nal has been processed:
 
 ![Concept use count](https://user-images.githubusercontent.com/8284677/83151929-ba818d80-a0ec-11ea-9a76-db9dead1342e.png)
 
 As we see, there are less concepts with higer use count than with low use count.
+
+Priority of the concepts, again after example1.nal has been processed:
 
 ![Concept priority histogram](https://user-images.githubusercontent.com/8284677/83151939-bbb2ba80-a0ec-11ea-8e9b-864cfd3505e5.png)
 
