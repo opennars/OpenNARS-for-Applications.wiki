@@ -1,4 +1,6 @@
 **Python interface**
+The interface file is available in /misc/Python/NAR.py
+From there:
 ```
 import NAR as nar
 print(nar.AddInput("<a --> b>."))
