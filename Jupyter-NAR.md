@@ -1,3 +1,5 @@
+UPDATE: Use misc/Python/NAR.py instead.
+
 For scientific experiments, Python in combination with Jupyter notebooks is a good way to produce reproducable and beautifully presented results.
 
 OpenNARS for Applications can easily be hooked up to a Jupyter Notebook, just include the NAR binary (and Cygwin1.dll on Windows) into the project directory:
