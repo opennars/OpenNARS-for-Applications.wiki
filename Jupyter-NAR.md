@@ -1,4 +1,4 @@
-UPDATE: Use misc/Python/NAR.py instead.
+**UPDATE: Use misc/Python/NAR.py instead.**
 
 For scientific experiments, Python in combination with Jupyter notebooks is a good way to produce reproducable and beautifully presented results.
 
