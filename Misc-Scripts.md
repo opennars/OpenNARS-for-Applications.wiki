@@ -1,3 +1,11 @@
+**Python interface**
+```
+import NAR as nar
+print(nar.AddInput("<a --> b>."))
+print(nar.AddInput("<?1 --> b>?"))
+nar.Exit()
+```
+
 **Example of processing toothbrush.nal with UDPNAR (Continuous run of ONA):** \
 Run with --verbose to see the steps of the demo \
 Run with --iterations to get an average of real-time required for handling toothbrush.nal
