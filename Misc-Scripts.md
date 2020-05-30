@@ -2,10 +2,14 @@
 The interface file is available in /misc/Python/NAR.py
 From there:
 ```
-import NAR as nar
-print(nar.AddInput("<a --> b>."))
-print(nar.AddInput("<?1 --> b>?"))
-nar.Exit()
+>>> import NAR as nar
+>>> print(nar.AddInput("<a --> b>."))
+{'input': [{'occurrenceTime': 'eternal', 'punctuation': '.', 'term': '<a --> b>', 'truth': {'frequency': '1.000000,', 'confidence': '0.900000'}}], 'derivations': [], 'answers': [], 'executions': []}
+>>> print(nar.AddInput("<?1 --> b>?"))
+{'input': [{'occurrenceTime': 'eternal', 'punctuation': '?', 'term': '<?1 --> b>'}], 'derivations': [], 'answers': [{'occurrenceTime': 'eternal', 'punctuation': '0', 'term': '<a --> b>', 'truth': {'frequency': '1.000000,', 'confidence': '0.900000'}}], 'executions': []}
+>>> print(nar.AddInput("*stats"))
+{'countConceptsMatchedTotal': 1.0, 'countConceptsMatchedMax': 1.0, 'countConceptsMatchedAverage': 0.0, 'currentTime': 2.0, 'total_concepts': 1.0, 'Maximum_chain_length_in_concept_hashtable': 1.0, 'Maximum_chain_length_in_atoms_hashtable': 1.0}
+>>> nar.Exit()
 ```
 
 **Example of processing toothbrush.nal with UDPNAR (Continuous run of ONA):** \
