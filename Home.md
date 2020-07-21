@@ -1,8 +1,12 @@
 Welcome to the OpenNARS-for-Applications wiki!
 
+First a few references:
+
 Publication: https://github.com/opennars/OpenNARS-for-Applications/releases/download/v0.8.3/ONA_Plan.pdf
+
 Presentation: https://github.com/opennars/OpenNARS-for-Applications/releases/download/v0.8.3/ONA_Plan.pdf
-Also see video tutorials: https://github.com/opennars/OpenNARS-for-Applications/wiki/Video-tutorials
+
+Also please see the video tutorials: https://github.com/opennars/OpenNARS-for-Applications/wiki/Video-tutorials
 
 The following diagram shows the high level architecture of the reasoner with the input sequencing and the two inference cycles; Sensorimotor and Semantic:
 
