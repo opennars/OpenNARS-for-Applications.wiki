@@ -6,6 +6,8 @@ Presentation: https://github.com/opennars/OpenNARS-for-Applications/releases/dow
 
 Also please see the video tutorials: https://github.com/opennars/OpenNARS-for-Applications/wiki/Video-tutorials
 
+-------------------------------------------------------------
+
 The following diagram shows the high level architecture of the reasoner with the input sequencing and the two inference cycles; Sensorimotor and Semantic:
 
 ![image](https://user-images.githubusercontent.com/10548679/75030647-7737d300-549c-11ea-8cca-911d4408a5e6.png)
