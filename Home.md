@@ -2,8 +2,6 @@ Welcome to the OpenNARS-for-Applications wiki! First a few references:
 
 Publication: https://github.com/opennars/OpenNARS-for-Applications/releases/download/v0.8.3/ONA_Architecture_and_Control.pdf
 
-Presentation: https://github.com/opennars/OpenNARS-for-Applications/releases/download/v0.8.3/ONA_Plan.pdf
-
 Also please see the video tutorials: https://github.com/opennars/OpenNARS-for-Applications/wiki/Video-tutorials
 
 -------------------------------------------------------------
