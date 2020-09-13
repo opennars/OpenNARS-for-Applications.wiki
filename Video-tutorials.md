@@ -2,7 +2,7 @@
 
 [OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-non-axiomatic-reasoning,-sensorimotor,-artificial-general-intelligence,-general-machine-intelligence,-procedure-learning,-autonomous-agent,-inference-control,-attention-)
 
-Alternatively, [OpenNARS for Applications: Architecture and Control, direct link](http://91.203.212.130/52.mp4)
+Alternatively, [OpenNARS for Applications: Architecture and Control, direct link](https://www.youtube.com/watch?v=pQIvXO2Zfb0)
 
 # Usage and demo:
 
