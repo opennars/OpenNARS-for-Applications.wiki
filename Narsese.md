@@ -51,6 +51,34 @@ though for operations without arguments, the following shortcut can be used:
 ^op
 ```
 
+***Restrictions***
+
+
+****1.****
+
+Copulas in ONA are binary, since it's using an array-based heap for terms. While there are ways to encode n-ary relations in a binary heap, the ONA philosophy, following KISS, encourages the use of left-nesting, which is also used by the system itself to compose sequences of events:
+
+```
+((a &/ b) &/ c).
+```
+
+****2.****
+
+Parallel temporal copulas (&|, and =|>) are not implemented, please use &/ and =/>, again due to KISS.
+If the order does not matter in some background knowledge you want to give the system, in addition to
+
+```
+<(a &/ b) =/> c>
+```
+
+also give it
+
+```
+<(b &/ a) =/> c>
+```
+
+to achieve the same as with &| for now.
+
 ***Optional syntactic improvements***
 
 The ONA parser does not require commas, and doesn't distinguish between < and (, also it supports infix format. 
