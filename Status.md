@@ -18,7 +18,7 @@
 
 - Make NAL-9 effective, add reliable self-control aspects, which includes the learning of mental behaviors. (this will be for v0.9.x)
 
-- Add more sensory channels.
+- Add more sensory channels and in a way that it will become easy for people to hook up ONA to a camera/microphone, depth camera, GPS and other sensors.
 
 - More NAL features will be added incrementally in the following releases when they turn out to be application-critical.
 
