@@ -1,25 +1,28 @@
 *How to use ONA:*
 
-**Per C API:**
-
-Initializes the system:
+**Initializes the system:**
 
 ```
 void NAR_INIT();
 ```
 
-Run the system for a certain amount of cycles:
+**Run the system for a certain amount of cycles:**
+
 ```
 void NAR_Cycles(int cycles);
 ```
 
-Add a Narsese sentence: (for the format of the string, see https://github.com/opennars/OpenNARS-for-Applications/wiki/Narsese )
+**Add a Narsese sentence:**
+
+(for the format of the string, see https://github.com/opennars/OpenNARS-for-Applications/wiki/Narsese )
 
 ```
 void NAR_AddInputNarsese(char *narsese_sentence);
 ```
 
-Add an operation, linking an operator name like ^say, to a procedure with the operator arguments as input.
+**Add an operation**
+
+links an operator name like ^say, to a procedure with the operator arguments as input the system can invoke whenever it desires to.
 
 ```
 void NAR_AddOperation(char *operator_name, Action procedure);
