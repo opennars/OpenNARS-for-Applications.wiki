@@ -11,9 +11,7 @@ It outputs all operator executions and question answers with the following forma
 ```
 Answer: Narsese
 ```
-for answers
-
-and
+for answers and
 
 ```
 ^OPNAME executed with args ARG_PRODUCT
