@@ -1,0 +1,22 @@
+The preferred way to interact with the system, both for humans and other computer systems.
+
+The shell is invoked by running 
+
+```
+./NAR shell
+```
+
+It outputs all operator executions and question answers with the following format:
+
+```
+Answer: Narsese
+```
+for answers
+
+and
+
+```
+^OPNAME executed with args ARG_PRODUCT
+```
+
+for operations, both which can be parsed easily by the application which invokes ONA as a subprocess.
