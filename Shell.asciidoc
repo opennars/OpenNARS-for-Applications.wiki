@@ -8,7 +8,7 @@ The shell is invoked by running
 ./NAR shell
 ```
 
-It outputs all operator executions and question answers with the following format:
+The system immediately listens for Narsese input lines and outputs all operator executions and question answers with the following format:
 
 ```
 Answer: Narsese
