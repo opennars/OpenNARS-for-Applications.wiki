@@ -64,8 +64,8 @@ Copulas in ONA are binary, since it's using an array-based heap for terms. While
 
 ****2.****
 
-Parallel temporal copulas (&|, and =|>) are not implemented, please use &/ and =/>, again due to KISS.
-If the order does not matter in some background knowledge you want to give the system, in addition to
+The parallel temporal copula &| is not implemented, please use &/ for now, again due to KISS.
+If the order does not matter in some background knowledge we want to give the system, in addition to
 
 ```
 <(a &/ b) =/> c>
