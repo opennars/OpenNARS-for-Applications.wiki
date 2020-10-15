@@ -20,6 +20,8 @@
 
 - Add more sensory channels.
 
+- More NAL features will be added incrementally in the following releases when they turn out to be application-critical.
+
 **Documentation side**
 
 - Improve and document the code with a literate programming tool.
@@ -29,7 +31,3 @@
 - Create a Github pages site showing the system capabilities nicely presented, also summarizing results from the aforementioned example repositories.
 
 - Update Wiki according to the system architecture publication in case there is an inconsistency.
-
-**Future TODO:**
-
-- More NAL features will be added incrementally in the following releases.
