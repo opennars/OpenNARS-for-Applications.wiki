@@ -28,6 +28,6 @@ links an operator name like ^say, to a procedure with the operator arguments as 
 void NAR_AddOperation(char *operator_name, Action procedure);
 ```
 
-Note: the operator arguments are given as a product (arg1 * tailProduct)
+Note: the operator arguments are given as a product term (arg1 * tailProduct)
 
 ```typedef void (*Action)(Term);```
