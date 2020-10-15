@@ -1,4 +1,7 @@
-*How to use ONA:*
+*How to use ONA's C API*
+
+The C API can easily be invoked/wrapped from higher-level languages. Though the recommended way to integrate the system is standard-IO via shell: https://github.com/opennars/OpenNARS-for-Applications/wiki/Shell
+
 
 **Initializes the system:**
 
