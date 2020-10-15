@@ -77,7 +77,7 @@ also give it
 <(b &/ a) =/> c>
 ```
 
-to achieve the same as with &| for now.
+to achieve the same as with &| for now. 
 
 ***Optional syntactic improvements***
 
