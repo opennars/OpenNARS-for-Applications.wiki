@@ -1,4 +1,4 @@
-OpenNARS's syntax is mostly compatible with OpenNAR's: https://github.com/opennars/opennars/wiki/Narsese-Grammar-(Input-Output-Format)
+ONA's syntax is mostly compatible with OpenNAR's: https://github.com/opennars/opennars/wiki/Narsese-Grammar-(Input-Output-Format)
 Most of Narsese is supported, but there are minor differences: 
 
 ***Custom truth values*** 
