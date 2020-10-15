@@ -1,5 +1,5 @@
 The preferred way to interact with the system, both for humans and other computer systems.
-API usage is not recommended to be used since NARS only needs Narsese as input and returns answers and operator executions,
+C API usage is not recommended since NARS only needs Narsese as input and returns answers and operator executions,
 which is true for all NARS implementations.
 
 The shell is invoked by running 
