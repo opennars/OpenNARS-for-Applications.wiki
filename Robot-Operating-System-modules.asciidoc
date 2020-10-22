@@ -22,4 +22,4 @@ This approach allows easy online-training on just a few examples in a matter of 
 
 **Module with generic numeric and boolean event encoders**
 
-This module will allow to map other sensor values and potential decision-relevant into Narsese events.
+This module will allow to map other sensor values and potential decision-relevant value changes (such as from a touch, light sensor or temperature) into Narsese events.
