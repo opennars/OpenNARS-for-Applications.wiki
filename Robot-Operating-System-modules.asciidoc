@@ -20,6 +20,6 @@ Will include a module for radar, LIDAR, ultrasonic. (will be included in later v
 Will be based on DFT + SOM, see https://www.youtube.com/watch?v=3l1HABvDKRk
 This approach allows easy online-training on just a few examples in a matter of seconds, it's fast and reliable as long as only a few decision-relevant sound signals need to be distinguished, with labels being completely optional.
 
-**Module for numeric and boolean event encoders**
+**Module with generic numeric and boolean event encoders**
 
 This module will allow to map other sensor values and potential decision-relevant into Narsese events.
