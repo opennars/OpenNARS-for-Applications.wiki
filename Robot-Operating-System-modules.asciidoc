@@ -1,5 +1,3 @@
-Modules include:
-
 **Reasoner module**
 
 A ROS module which accepts String messages containing Narsese in the same way as the NAR shell accepts.
