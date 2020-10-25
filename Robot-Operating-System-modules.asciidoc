@@ -5,7 +5,7 @@ image::https://user-images.githubusercontent.com/8284677/97098201-1a676a80-1672-
 A ROS module which accepts String messages containing Narsese in the same way as the NAR shell accepts.
 Its output are String messages corresponding to the execution of operators, with the format: "opname arg1 ... argn" (a space-separated string).
 
-**Vision module (ona_darknet)**
+**Vision module (darknet_ros via ona_darknet)**
 
 This module utilizes YOLO via darknet to detect objects, their location and size in images. It includes an encoder (ona_darknet.py) which encodes the output information into Narsese so that NARS can reason about the position, class and size of detected objects and combinations thereof.
 
