@@ -11,7 +11,7 @@ This module utilizes YOLO via darknet to detect objects, their location and size
 
 image::https://user-images.githubusercontent.com/8284677/97098200-18051080-1672-11eb-9ec1-316eea596516.png[ONA vision]
 
-**QR-Code module (ona_visp_auto_tracker**
+**QR-Code module (ona_visp_auto_tracker)**
 
 For some robotic experiments, putting QR-Codes on relevant objects is feasible, ONA contains an encoder (ona_visp_auto_tracker.py) which encodes the output information into Narsese, and can take the angle into account to for instance detect whether a door is open or closed.
 
