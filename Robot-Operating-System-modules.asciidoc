@@ -1,17 +1,17 @@
 image::https://user-images.githubusercontent.com/8284677/97098201-1a676a80-1672-11eb-8bf0-58e655ae7783.png[Design]
 
-**Reasoner module ona_ros**
+**Reasoner module (ona_ros)**
 
 A ROS module which accepts String messages containing Narsese in the same way as the NAR shell accepts.
 Its output are String messages corresponding to the execution of operators, with the format: "opname arg1 ... argn" (a space-separated string).
 
-**Vision module**
+**Vision module (ona_darknet)**
 
 This module utilizes YOLO via darknet to detect objects, their location and size in images. It includes an encoder (ona_darknet.py) which encodes the output information into Narsese so that NARS can reason about the position, class and size of detected objects and combinations thereof.
 
 image::https://user-images.githubusercontent.com/8284677/97098200-18051080-1672-11eb-9ec1-316eea596516.png[ONA vision]
 
-**QR-Code module**
+**QR-Code module (ona_visp_auto_tracker**
 
 For some robotic experiments, putting QR-Codes on relevant objects is feasible, ONA contains an encoder (ona_visp_auto_tracker.py) which encodes the output information into Narsese, and can take the angle into account to for instance detect whether a door is open or closed.
 
