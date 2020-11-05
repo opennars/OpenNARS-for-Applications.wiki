@@ -14,7 +14,7 @@
 
 **AGI side**
 
-- Increase inductive abilities by incrementally removing restrictions, considering Relational Frame Theory etc.
+- Increase inductive abilities by incrementally removing restrictions, considering Relational Frame Theory etc. (also see https://groups.google.com/g/open-nars/c/Kn3BQoIe5Is )
 
 - Make NAL-9 effective, add reliable self-control aspects, which includes the learning of mental behaviors. (this will be for v0.9.x)
 
