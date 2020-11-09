@@ -51,7 +51,7 @@ This highlights ONA's quicker learning, allowing it to reach high success rates 
 
 ![QL fail](https://user-images.githubusercontent.com/8284677/98542955-a7710d00-2289-11eb-8ca4-f86ac763ee47.png)
 
-In the ONA Alien (a form of space invader) example, both systems learn quickly, here the results are more comparable, though once again ONA finds a good solution earlier. Within twice the time frame, in this case, QLearning ends up with a slightly behavior though.
+In the ONA Alien (a form of space invader) example, both systems learn quickly, here the results are more comparable, though once again ONA finds a good solution earlier. Within twice the time frame, in this case, QLearning ends up with a slightly better behavior though.
 
 ![Alien comparison](https://user-images.githubusercontent.com/8284677/98543077-d5565180-2289-11eb-9559-2b1319e9c2d8.png)
 
