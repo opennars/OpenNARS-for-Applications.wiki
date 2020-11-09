@@ -42,4 +42,5 @@ Cartpole metrics: successes=9887.000000, failures=115.000000, ratio=0.988502, ti
 
 Example plot from Pong which can be obtained with the scripts mentioned above:
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98539357-177c9480-2284-11eb-9ed2-e74df91777fe.png)
+
 This highlights ONA's quicker learning, allowing it to reach high success rates much earlier.
