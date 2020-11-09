@@ -40,7 +40,9 @@ Alien metrics: shots=4113 hits=3074 ratio=0.747386 time=20001
 Cartpole metrics: successes=9887.000000, failures=115.000000, ratio=0.988502, time=10001
 ```
 
-Example plot from Pong which can be obtained with the scripts mentioned above:
+Example plot from two Pong variants which can be obtained with the scripts mentioned above:
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98539357-177c9480-2284-11eb-9ed2-e74df91777fe.png)
+
+![ONA vs. QLearning2](https://user-images.githubusercontent.com/8284677/98542824-6d077000-2289-11eb-9df8-2995d1e68a71.png)
 
 This highlights ONA's quicker learning, allowing it to reach high success rates much earlier.
