@@ -10,7 +10,7 @@ BASE/comparison.py
 BASE/plot.py
 ```
 First run BASE/comparison.py to generate the outputs from the procedure learning examples.
-Then run BASE/plot.py to generate output plots.
+Then run BASE/plot.py to generate the output plots from the generated data.
 Comparison numbers of end performance are also displaced by running evaluation.py in the specific branches.
 
 ## Weaknesses of QLearning
