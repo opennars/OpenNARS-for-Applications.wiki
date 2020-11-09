@@ -19,7 +19,7 @@ While there usually exist parameters for a specific example for which QLearning 
 1. ONA does not rely on a time-dependent hence implicitly example-dependent shrinking learning rate gamma.
 2. ONA reduces motorbabbling by itself once its decisions become more reliable, and hence does not depend on a time-dependent reduction of alpha either.
 3. High learning rates lead to the QLearner oscilating strongly in its state-actions mappings instead of refining an existing solution, hampering it from finding a good solution.
-4. Low learning rate makes QLearner's learn slow, disqualifying it for online learning.
+4. Low learning rate makes QLearner's learn slow, disqualifying it for online learning, additionally it hampers the learner from adapting to changes after the learning rate was already significantly reduced.
 5. A too quick learning rate decay can hamper the QLearner from finding good mappings within a given timeframe.
 3. and 4. raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA this tradeoff doesn't kick in in such a strong way, it can learn quickly while allowing to find good policies without depending on implicit example-specific parameter assumptions.
 
