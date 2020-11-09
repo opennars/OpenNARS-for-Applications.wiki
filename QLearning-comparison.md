@@ -2,12 +2,13 @@
 
 Scripts to compare QLearning with version v0.8.5 (last tested version) are available.
 The scripts are available in /home/tc/OpenNARS-for-Applications/misc/evaluation/
-It demands a directory structure like this:
+It demands the following directory structure:
+```
 BASE/master <- v0.8.5 (built via its build.sh)
 BASE/QLearningComparison <- QLearningComparison branch (built via its build.sh)
 BASE/comparison.py
 BASE/plot.py
-
+```
 First run BASE/comparison.py to generate the outputs from the procedure learning examples.
 Then run BASE/plot.py to generate output plots.
 Comparison numbers of end performance are also displaced by running evaluation.py in the specific branches.
