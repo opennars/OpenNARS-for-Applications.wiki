@@ -15,7 +15,7 @@ Comparison numbers of end performance are also displaced by running evaluation.p
 
 ## Weaknesses of QLearning
 
-While there usually exist parameters for which QLearning will converge to a stable policy, these either need to be obtained by meta-optimization or hand-tuning. ONA parameters generalize better across examples, due to lack of reliance on example-specific timings and learning rates:
+While there usually exist parameters for a specific example for which QLearning will converge to a stable policy, these either need to be obtained by meta-optimization or hand-tuning. ONA parameters generalize better across examples, due to lack of reliance on example-specific timings and learning rates:
 1. ONA does not rely on a time-dependent hence implicitly example-dependent shrinking learning rate gamma.
 2. ONA reduces motorbabbling by itself once its decisions become more reliable, and hence does not depend on a time-dependent reduction of alpha either.
 3. High learning rates lead to the QLearner oscilating strongly in its state-actions mappings instead of refining an existing solution, hampering it from finding a good solution.
