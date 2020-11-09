@@ -23,7 +23,7 @@ While there usually exist parameters for which QLearning will converge to a stab
 5. A too quick learning rate decay can hamper the QLearner from finding good mappings within a given timeframe.
 3. and 4. raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA this tradeoff doesn't kick in in such a strong way, it can learn quickly while allowing to find good policies without depending on implicit example-specific parameter assumptions.
 
-Recent comparisons resulted in the following values in the example demos running for 10/20K steps, which especially shows ONA's much quicker adaptation:
+Recent comparisons resulted in the following values in the example demos running for 10/20K steps, which especially shows ONA's quicker adaptation:
 
 QLearning: (Gamma=0.8, Lambda=0.1, Alpha=0.1)
 ```
