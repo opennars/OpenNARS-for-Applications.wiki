@@ -1,6 +1,6 @@
 ## Running QL comparisons with ONA
 
-Scripts to compare QLearning with version v0.8.5 (last tested version) is available.
+Scripts to compare QLearning with version v0.8.5 (last tested version) are available.
 The scripts are available in /home/tc/OpenNARS-for-Applications/misc/evaluation/
 It demands a directory structure like this:
 BASE/master <- v0.8.5 (built via its build.sh)
