@@ -22,7 +22,7 @@ While there usually exist parameters for a specific example for which QLearning 
 4. Low learning rate makes QLearner's learn slow, disqualifying it for online learning, additionally it hampers the learner from adapting to changes after the learning rate was already significantly reduced.
 5. A too quick learning rate decay can hamper the QLearner from finding good mappings within a given timeframe.
 
-These points raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA and generally NARS implementations this tradeoff doesn't kick in in such a way due to NARS's ability to quantify uncertainty and measuring of evidence. This allows it to learn quickly while allowing to find good policies without depending on implicit example-specific parameter assumptions.
+These points raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA and generally NARS implementations this tradeoff doesn't kick in in such a way due to NARS's ability to quantify uncertainty and measuring of evidence. This allows it to learn quickly while allowing to find good hypotheses without depending on implicit example-specific parameter assumptions.
 
 Recent comparisons resulted in the following values in the example demos running for 10/20K steps, which especially shows ONA's quicker adaptation:
 
