@@ -19,20 +19,20 @@ While there usually exist parameters for which QLearning will converge to a stab
 1. ONA does not rely on a time-dependent hence implicitly example-dependent shrinking learning rate gamma.
 2. ONA reduces motorbabbling by itself once its decisions become more reliable, and hence does not depend on a time-dependent reduction of alpha either.
 3. High learning rates lead to the QLearner oscilating strongly in its state-actions mappings instead of refining an existing solution, hampering it from finding a good solution.
-4. Low learning rate makes QLearner's learning slow, disqualifying it for online learning.
+4. Low learning rate makes QLearner's learn slow, disqualifying it for online learning.
 5. A too quick learning rate decay can hamper the QLearner from finding good mappings within a given timeframe.
 3. and 4. raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA this tradeoff doesn't kick in in such a strong way, it can learn quickly while allowing to find good policies without depending on implicit example-specific parameter assumptions.
 
 Recent comparisons resulted in the following values in the example demos running for 10/20K steps, which especially shows ONA's much quicker adaptation:
 
-QLearning:
+QLearning: (Gamma=0.8, Lambda=0.1, Alpha=0.1)
 ```
 Pong metrics: Hits=219 misses=363 ratio=0.376289 time=10001
 Pong2 metrics: Hits=203 misses=135 ratio=0.600592 time=10001
 Alien metrics: shots=3744 hits=2309 ratio=0.616720 time=20001
 Cartpole metrics: successes=121.000000, failures=14939.000000, ratio=0.008035, time=10001
 ```
-ONA:
+ONA: (default config)
 ```
 Pong metrics: Hits=463 misses=107 ratio=0.812281 time=10001
 Pong2 metrics: Hits=338 misses=4 ratio=0.988304 time=10001
