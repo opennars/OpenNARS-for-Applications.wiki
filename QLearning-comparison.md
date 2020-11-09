@@ -46,3 +46,8 @@ Example plot from two Pong variants which can be obtained with the scripts menti
 ![ONA vs. QLearning2](https://user-images.githubusercontent.com/8284677/98542824-6d077000-2289-11eb-9df8-2995d1e68a71.png)
 
 This highlights ONA's quicker learning, allowing it to reach high success rates much earlier.
+
+Unfortunately, with the same parameters, the QLearner struggles to find a good state-action mapping in Cartpole within the limited time frame:
+
+![QL fail](https://user-images.githubusercontent.com/8284677/98542955-a7710d00-2289-11eb-8ca4-f86ac763ee47.png)
+
