@@ -55,6 +55,6 @@ In the ONA Alien (a form of space invader) example, both systems learn quickly, 
 
 ![Alien comparison](https://user-images.githubusercontent.com/8284677/98543077-d5565180-2289-11eb-9559-2b1319e9c2d8.png)
 
-## Weakness of ONA
+## Distinguished properties of ONA
 
 Clearly, ONA demands more computational resources. First the correlations it mines are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment. Second, correlating is not everything its inference is doing. There is a similarity in both NARS and RL decision theories, in that actions are chosen which most likely will lead to the desired outcome or reward, though the calculations vary greatly. Another key distinction is that in ONA goals can change, and there can be multiple of them.
