@@ -24,6 +24,8 @@ All time dependencies of hyperparameters are implicitly example-specific, and ha
 
 Now where parameter decay has been forbidden, there is still the question what a good tradeoff between learning speed and success ratio after learning is, how high the learning rate should be, which of course depends on the requirements. Most importantly, ONA and generally NARS isn't affected by this tradeoff, due to its way of handling uncertainty and measuring of evidence, especially allowing multiple hypotheses to co-exist to avoid overfitting. These aspects allow it to learn as quickly as the evidence and resources allow for, while not depending on implicit example-specific parameter assumptions.
 
+## Practical comparison
+
 Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 5K steps which show the largest differences in behavior:
 
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98808566-3f026700-2414-11eb-82d3-a00f12db9f71.png)
@@ -46,6 +48,6 @@ Last, in the ONA Alien (a form of space invader) example, ONA learns faster on a
 
 - Clearly, ONA demands more computational resources, for various reasons. First the correlations it mines are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment. Second, correlating is not everything its inference is doing, and the general inference mechanisms have their cost.
 
-- There is a similarity in both NARS and RL decision theories, in that actions are chosen which most likely will lead to the desired outcome or reward, though the calculations vary greatly. 
+- There is a similarity in both NARS and RL decision theories, in that actions tend to be chosen which most likely will lead to the desired outcome or reward, though the calculations and design philosophies vary greatly. 
 
-- Another key distinction is that in ONA goals can change, and there can be multiple of them.
+- Another key distinction is that in ONA goals can change, and there can be multiple of them which are pursued simultaneously. This however is not the focus of this page, which concentrates on overlapping capability and how this capability is affected by the different methods.
