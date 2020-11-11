@@ -14,7 +14,7 @@ BASE/plot.py
 First run BASE/comparison.py to generate the outputs from the procedure learning examples.
 Then run BASE/plot.py to generate the output plots from the generated data.
 
-## Weaknesses of QLearning
+## Theoretical comparison
 
 While there usually exist hyperparameters for examples for which Q-learning will converge to a suitable policy, these hyperparameters either need to be obtained by meta-optimization or hand-tuning by a human, both taking example-specific performance into account. ONA parameters on the other hand are mostly independent of particular examples:
 1. ONA does not rely on learning rates and changes thereof. New evidence always weights equally much, and how much it changes an existing belief is only dependent on the amount of evidence which already supports it, making well-reinforced beliefs automatically more stable. 
@@ -26,17 +26,19 @@ Now where parameter decay has been forbidden, there is still the question what a
 
 Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 5K steps which show the largest differences in behavior:
 
-![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98539357-177c9480-2284-11eb-9ed2-e74df91777fe.png)
+![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98808566-3f026700-2414-11eb-82d3-a00f12db9f71.png)
 
-![ONA vs. QLearning2](https://user-images.githubusercontent.com/8284677/98542824-6d077000-2289-11eb-9df8-2995d1e68a71.png)
+![ONA vs. QLearning2](https://user-images.githubusercontent.com/8284677/98808582-46c20b80-2414-11eb-8161-5962e234281f.png)
 
-This highlights ONA's quicker learning, allowing it to reach high success rates much earlier. Unfortunately, with the same parameters, the QLearner struggles to find a good state-action mapping in Cartpole in time.
+This highlights ONA's quicker learning capability, which allows it to reach high success rates much earlier on average, which is visible both in pong and pong2. In pong2, the performance after 10K steps turned out to be comparable, though again ONA learned faster. Please also note that in pong2 only ONA managed to learnt the use of the ^stop operator, at least two times, which gave it a lead in this cases.
 
-![QL fail](https://user-images.githubusercontent.com/8284677/98542955-a7710d00-2289-11eb-8ca4-f86ac763ee47.png)
+. Unfortunately, with the same parameters, the QLearner struggled to find a good state-action mapping in Cartpole within 10K steps, except of two runs where it started to catch up:
 
-In the ONA Alien (a form of space invader) example, both systems learn quickly, here the results are more comparable, though once again ONA finds a good solution earlier, and performs better even within four times the time frame than shown in the plots (see numbers above).
+![QL fail](https://user-images.githubusercontent.com/8284677/98808606-53466400-2414-11eb-9260-57773e435cfc.png)
 
-![Alien comparison](https://user-images.githubusercontent.com/8284677/98543077-d5565180-2289-11eb-9559-2b1319e9c2d8.png)
+In the ONA Alien (a form of space invader) example, ONA learns faster on average, while the end performance after 10K steps is comparable:
+
+![Alien comparison](https://user-images.githubusercontent.com/8284677/98808597-4f1a4680-2414-11eb-8a98-f4cbf7ee0456.png)
 
 ## Distinguished properties of ONA
 
