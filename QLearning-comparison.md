@@ -1,45 +1,28 @@
 ## Running QL comparisons with ONA
 
-Scripts to compare QLearning with version v0.8.5 (last tested version) are available.
+Scripts for detailed procedure learning comparisons between branches are available.
 The scripts are available in OpenNARS-for-Applications/misc/evaluation/
+In this page we will compare QLearnerComparison branch which implements a QLearner-based agent with master.
+
 It demands the following directory structure:
 ```
 BASE/master <- v0.8.5 (built via its build.sh)
-BASE/QLearningComparison <- QLearningComparison branch (built via its build.sh)
+BASE/QLearnerComparison <- QLearnerComparison branch (built via its build.sh)
 BASE/comparison.py
 BASE/plot.py
 ```
 First run BASE/comparison.py to generate the outputs from the procedure learning examples.
 Then run BASE/plot.py to generate the output plots from the generated data.
-Comparison numbers of end performance are also displaced by running evaluation.py in the specific branches.
 
 ## Weaknesses of QLearning
 
-While there usually exist parameters for a specific example for which QLearning will converge to a stable policy, these either need to be obtained by meta-optimization or hand-tuning. ONA parameters generalize better across examples, due to lack of reliance on example-specific timings and learning rates:
-1. ONA does not rely on a time-dependent hence implicitly example-dependent shrinking learning rate gamma.
-2. ONA reduces motorbabbling by itself once its decisions become more reliable, and hence does not depend on a time-dependent reduction of alpha either.
-3. High learning rates lead to the QLearner oscilating strongly in its state-actions mappings instead of refining an existing solution, hampering it from finding good solutions.
-4. Low learning rate makes QLearner's learn slow, disqualifying it for online learning, additionally it hampers the learner from adapting to changes after the learning rate was already significantly reduced.
-5. A too quick learning rate decay can hamper the QLearner from finding good mappings within a given timeframe.
+While there usually exist hyperparameters for examples for which Q-learning will converge to a suitable policy, these hyperparameters either need to be obtained by meta-optimization or hand-tuning by a human, both taking example-specific performance into account. ONA parameters on the other hand are mostly independent of particular examples:
+1. ONA does not rely on learning rates and changes thereof. New evidence always weights equally much, and how much it changes an existing belief is only dependent on the amount of evidence which already supports it, making well-reinforced beliefs automatically more stable. 
+2. ONA reduces motorbabbling by itself once the hypotheses it bases its decisions on are stable and predict successfully, and hence does not depend on a time-dependent reduction of alpha. 
 
-These points raise the question what the perfect tradeoff between learning speed and success ratio after learning is. The answer to this is example-dependent, and whether learning speed is more important than converged success ratio or vice versa. In ONA and generally NARS implementations this tradeoff doesn't kick in in such a way due to NARS's ability to quantify uncertainty and measuring of evidence. This allows it to learn quickly while allowing to find good hypotheses without depending on implicit example-specific parameter assumptions.
+All time dependencies of hyperparameters are implicitly example-specific, and have hence to be avoided when generality is evaluated. Reduction of learning rate hampers the learner to keep adapting to new circumstances after some time, and temporal reduction of motorbabbling will hamper it from even attemping alternative solutions. Generally, a lower learning rate makes the Q-learner learn slower, making it a potentially bad choice whenever learning speed matters. But also a high learning rate is problematic, it can hamper the Q-learner to refine its behavior further, essentially letting it oscillate between options.
 
-Recent comparisons resulted in the following values in the example demos running for 10/20K steps, which especially shows ONA's quicker adaptation:
-
-QLearning: (Gamma=0.8, Lambda=0.1, Alpha=0.1)
-```
-Pong metrics: Hits=219 misses=363 ratio=0.376289 time=10001
-Pong2 metrics: Hits=203 misses=135 ratio=0.600592 time=10001
-Alien metrics: shots=3744 hits=2309 ratio=0.616720 time=20001
-Cartpole metrics: successes=121.000000, failures=14939.000000, ratio=0.008035, time=10001
-```
-ONA: (default config)
-```
-Pong metrics: Hits=463 misses=107 ratio=0.812281 time=10001
-Pong2 metrics: Hits=338 misses=4 ratio=0.988304 time=10001
-Alien metrics: shots=4113 hits=3074 ratio=0.747386 time=20001
-Cartpole metrics: successes=9887.000000, failures=115.000000, ratio=0.988502, time=10001
-```
+Now where parameter decay has been forbidden, there is still the question what a good tradeoff between learning speed and success ratio after learning is, how high the learning rate should be, which of course depends on the requirements. Most importantly, ONA and generally NARS isn't affected by this tradeoff, due to its way of handling uncertainty and measuring of evidence, especially allowing multiple hypotheses to co-exist to avoid overfitting. These aspects allow it to learn as quickly as the evidence and resources allow for, while not depending on implicit example-specific parameter assumptions.
 
 Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 5K steps which show the largest differences in behavior:
 
