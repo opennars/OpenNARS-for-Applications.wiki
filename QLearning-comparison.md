@@ -38,7 +38,7 @@ Unfortunately, with the same parameters, the QLearner struggled to find a good s
 
 ![QL fail](https://user-images.githubusercontent.com/8284677/98808606-53466400-2414-11eb-9260-57773e435cfc.png)
 
-Last, in the ONA Alien (a form of space invader) example, ONA learns faster on average, while the end performance after 10K steps is comparable (as it tends to be when both techniques succeed, due to the similar behavior found):
+Last, in the ONA Alien (a form of space invader) example, ONA learns faster on average, while the end performance after 10K steps is comparable (as it tends to be when both techniques succeed, due to the similar found behavior):
 
 ![Alien comparison](https://user-images.githubusercontent.com/8284677/98808597-4f1a4680-2414-11eb-8a98-f4cbf7ee0456.png)
 
