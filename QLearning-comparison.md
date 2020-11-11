@@ -26,7 +26,7 @@ Now where parameter decay has been forbidden, there is still the question what a
 
 ## Practical comparison
 
-Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 5K steps which show the largest differences in behavior:
+Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 10K steps which show the largest differences in behavior: (Q-learning parameters: Gamma = 0.8, Lambda = 0.1, Alpha = 0.1, ONA parameters: default config of ONA v0.8.5)
 
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98808566-3f026700-2414-11eb-82d3-a00f12db9f71.png)
 
