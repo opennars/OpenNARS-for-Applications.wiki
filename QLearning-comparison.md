@@ -36,7 +36,7 @@ This highlights ONA's quicker learning capability, which allows it to reach high
 
 In pong2, the performance after 10K steps turned out to be comparable, though again ONA learned faster. Please also note that in pong2 only ONA managed to learn the use of the ^stop operator, at least in 2 of 10 runs, which gave it a success ratio lead in these particular cases.
 
-Unfortunately, with the same parameters, the QLearner struggled to find a good state-action mapping in Cartpole within 10K steps, except of two runs where it started to look promising:
+Unfortunately, with the same parameters, the QLearner struggled to find a good state-action mapping in Cartpole within 10K steps, except of two runs where it started to look promising, while ONA performed excellent in all runs:
 
 ![QL fail](https://user-images.githubusercontent.com/8284677/98808606-53466400-2414-11eb-9260-57773e435cfc.png)
 
