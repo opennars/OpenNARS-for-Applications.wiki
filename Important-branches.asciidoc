@@ -2,4 +2,4 @@
 
 ROBOT: Experiments on real robots
 
-QLearningComparison: Comparison with Q-Learning
+QLearningComparison: Q-Learning wrapped into NAR module for procedure learning comparison without need to alter examples.
