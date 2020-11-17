@@ -1,5 +1,3 @@
-# Branches which matter
-
-ROBOT: Experiments on real robots
+ROBOT: ./NAR robot and ./NAR robot2 running on real NXT robots
 
 QLearningComparison: Q-Learning wrapped into NAR module for procedure learning comparison without need to alter examples.
