@@ -8,8 +8,8 @@ It demands the following directory structure:
 ```
 BASE/master <- v0.8.5 (built via its build.sh)
 BASE/QLearnerComparison <- QLearnerComparison branch (built via its build.sh)
-BASE/comparison.py
-BASE/plot.py
+BASE/comparison.py (copy from master, OpenNARS-for-Applications/misc/evaluation/)
+BASE/plot.py (copy from master, OpenNARS-for-Applications/misc/evaluation/)
 ```
 First run BASE/comparison.py to generate the outputs from the procedure learning examples.
 Then run BASE/plot.py to generate the output plots from the generated data.
