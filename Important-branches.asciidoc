@@ -1,3 +1,5 @@
 QLearningComparison: Q-Learning wrapped into NAR module for procedure learning comparison without need to alter examples.
 
 MSC2: Minimal Sensorimotor Component (NAL-7/8 inference rules only, sufficient for procedure learning)
+
+SkipEventsFIFO:extended FIFO which allows to skip events in sequences as well.
