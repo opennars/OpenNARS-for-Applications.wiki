@@ -26,6 +26,9 @@ All time dependencies of hyperparameters are implicitly example-specific, and ha
 
 Example plot from two Pong variants which can be obtained with the scripts mentioned above, displayed for the first 10K steps which show the largest differences in behavior: (Q-learning parameters: Gamma = 0.8, Lambda = 0.1, Alpha = 0.1, Epsilon = 0.1, ONA parameters: default config of ONA v0.8.5)
 
+The experiment was ran over 5000 iterations, which with the used simulation speed, corresponds to close to 300 opportunities to catch the ball on average. Both methods received horizontal ball position relative to the bat discretized into 3 values $\{left, center, right\}$.
+The actions are $\^left$ and $\^right$.
+
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98808566-3f026700-2414-11eb-82d3-a00f12db9f71.png)
 
 This highlights ONA's quicker learning capability, which allows it to reach high success rates much earlier on average, which is visible both in pong, but also in pong2:
