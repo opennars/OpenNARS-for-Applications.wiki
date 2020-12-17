@@ -1,6 +1,6 @@
 **WARNING: THESE RESULTS ARE NOT YET PEER-REVIEWED!**
 
-For a peer-reviewed initial comparison, please see
+For a peer-reviewed initial comparison though the faster learning speeds are consistent with the findings of the following peer-reviewed paper which includes ONA in the comparison with Q-Learners.
 "Eberding, L. M., Thórisson, K. R., Sheikhlar, A., & Andrason, S. P. (2020). SAGE: Task-Environment Platform for Evaluating a Broad Range of AI Learners. In Artificial General Intelligence: 13th International Conference, AGI 2020, St. Petersburg, Russia, September 16–19, 2020, Proceedings (Vol. 12177, p. 72). Springer Nature."
 
 
