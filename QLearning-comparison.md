@@ -48,10 +48,16 @@ Last, in the Alien (a form of Space Invader) example, ONA learns faster on avera
 
 ![Alien comparison](https://user-images.githubusercontent.com/8284677/98808597-4f1a4680-2414-11eb-8a98-f4cbf7ee0456.png)
 
-## Distinguished properties of ONA
+## Summary of distinguished properties of ONA
 
-- Clearly, ONA demands more computational resources, for various reasons. First the correlations it mines are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment. Second, correlating is not everything its inference is doing, and the general inference mechanisms have their cost.
+- ONA does not need a specific reduction of learning rate and exploration rate to work well for a particular example, hence needs less parameter tuning.
+
+- ONA demands more computational resources than a table-based Q-Learning implementation. 
+
+- The correlations ONA finds are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment.
+
+- ONA allows to pursue multiple goals / objectives in parallel rather than pursuing a single max. reward outcome.
+
+- ONA goals can change, and there can be multiple of them which are pursued simultaneously. This however is not the focus of this page, which concentrates on overlapping capability and how this capability is affected by the different methods.
 
 - There is a shared property of both the NARS and RL decision theories, in that actions tend to be chosen which most likely will lead to the desired outcome or reward, though in NARS there is no guarantee since there can be multiple such outcomes competing for attention simultaneously.
-
-- Another key distinction is that in ONA goals can change, and there can be multiple of them which are pursued simultaneously. This however is not the focus of this page, which concentrates on overlapping capability and how this capability is affected by the different methods.
