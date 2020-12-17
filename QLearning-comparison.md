@@ -1,3 +1,9 @@
+WARNING: THESE RESULTS ARE NOT YET PEER-REVIEWED!
+
+For a peer-reviewed initial comparison, please see
+[5] Eberding, L. M., Thórisson, K. R., Sheikhlar, A., & Andrason, S. P. (2020). SAGE: Task-Environment Platform for Evaluating a Broad Range of AI Learners. In Artificial General Intelligence: 13th International Conference, AGI 2020, St. Petersburg, Russia, September 16–19, 2020, Proceedings (Vol. 12177, p. 72). Springer Nature.
+
+
 ## Running QL comparisons with ONA
 
 Scripts for detailed procedure learning comparisons between branches are available.
