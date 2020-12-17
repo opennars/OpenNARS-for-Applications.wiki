@@ -27,16 +27,18 @@ The grid search found the best hyperparameters for the Q-Learning to be alpha=0.
 
 ## Practical comparison
 
-The experiment was ran over 10000 iterations, which with the used simulation speed, corresponds to close to 500 opportunities to catch the ball on average. Both methods received horizontal ball position relative to the bat discretized into 3 values left, center, right.
+The Pong experiment was ran over 10000 iterations, which with the used simulation speed, corresponds to close to 500 opportunities to catch the ball on average. Both methods received horizontal ball position relative to the bat discretized into 3 values left, center, right.
 The actions are ^left and right.
 
 ![ONA vs. QLearning](https://user-images.githubusercontent.com/8284677/98808566-3f026700-2414-11eb-82d3-a00f12db9f71.png)
 
-This highlights ONA's quicker learning capability, which allows it to reach high success rates much earlier on average, which is visible both in pong, but also in pong2:
+The result highlights ONA's quicker learning ability, which allows it to reach high success rates much earlier on average.
+
+The second example, Pong2 adds one more action, ^stop, which ideally would be called by the agent whenever the ball is in the center relative to the bat:
 
 ![ONA vs. QLearning2](https://user-images.githubusercontent.com/8284677/98808582-46c20b80-2414-11eb-8161-5962e234281f.png)
 
-In pong2, the performance after 10K steps turned out to be comparable, though again ONA learned faster. Please also note that in pong2 only ONA managed to learn the use of the ^stop operator, at least in 2 of 10 runs, which gave it a success ratio lead in these particular cases.
+The performance after 10K steps turned out to be comparable, though again ONA learned faster. Please also note that in pong2 only ONA managed to learn the use of the ^stop operator, at least in 2 of 10 runs, which gave it an average success ratio lead in these particular cases.
 
 Unfortunately, with the same parameters, the QLearner struggled to find a good state-action mapping in Cartpole within 10K steps, except of two runs where it started to look promising, while ONA performed excellent in all runs:
 
