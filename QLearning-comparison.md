@@ -56,8 +56,8 @@ Last, in the Alien (a form of Space Invader) example, ONA learns faster on avera
 
 - The recurring correlations ONA finds are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment. Should an event become a goal in the future, or should its occurrence turn out to become necessary as an intermediate step to reach an outcome, ONA can immediately exploit the previously learned knowledge. to make it happen.
 
-- ONA allows to pursue multiple goals / objectives in parallel rather than pursuing a single max. reward outcome.
+- ONA allows to pursue multiple goals / objectives simultaneously rather than pursuing a single max. reward outcome.
 
-- ONA goals can change, and there can be multiple of them which are pursued simultaneously. This however is not the focus of this page, which concentrates on overlapping capability and how this capability is affected by the different methods.
+- Goals in ONA can change at any time, and when it happens the system's knowledge can be used to achieve the new goals without having to re-learn a state-action mapping.
 
 - There is a shared property of both the NARS and RL decision theories, in that actions tend to be chosen which most likely will lead to the desired outcome or reward, though in NARS there is no guarantee since there can be multiple such outcomes competing for attention simultaneously.
