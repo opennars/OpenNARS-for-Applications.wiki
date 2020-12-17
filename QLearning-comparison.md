@@ -54,7 +54,7 @@ Last, in the Alien (a form of Space Invader) example, ONA learns faster on avera
 
 - ONA demands more computational resources than a table-based Q-Learning implementation. 
 
-- The correlations ONA finds are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment.
+- The recurring correlations ONA finds are not only about reward as consequent. This allows it to learn temporal patterns even in the absence of reward / goal fulfillment. Should an event become a goal in the future, or should its occurrence turn out to become necessary as an intermediate step to reach an outcome, ONA can immediately exploit the previously learned knowledge. to make it happen.
 
 - ONA allows to pursue multiple goals / objectives in parallel rather than pursuing a single max. reward outcome.
 
