@@ -1,7 +1,7 @@
 ONA's syntax is mostly compatible with OpenNAR's: https://github.com/opennars/opennars/wiki/Narsese-Grammar-(Input-Output-Format)
 Most of Narsese is supported, but there are minor differences: 
 
-***BNF***
+*BNF*
 task ::= sentence
 
 sentence ::= belief | question | goal 
@@ -37,6 +37,8 @@ truth ::= '{ float float '}
 desire ::= '{ float float '}
 
 tense ::= ':|: //indicating "current time"
+
+*Other*
 
 ***Custom truth values*** 
 
