@@ -18,11 +18,13 @@ statement ::= compound-statement [ copula compound-statement ]
 copula ::== '--> | '<-> | '==> | '=/> | '=|>
 
 compound-statement ::=   ['!] compound-term [ statement-operator compound-term ]   // Infix
+
                        | ['!] statement-operator compound-term compound-term       // Prefix		
 
 statement-operator ::= '&& | '&/ | '&|
 
 compound-term ::=   term [ term-operator term ]     // Infix
+
                   | term-operator term term	    // Prefix
 
 term-operator ::== '& | '| | '- | '~ | '* | '/1 | '/2 | '\1 | '\2
