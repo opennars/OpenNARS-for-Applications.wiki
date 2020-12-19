@@ -2,7 +2,7 @@ ONA's syntax is mostly compatible with OpenNAR's: https://github.com/opennars/op
 Most of Narsese is supported, but there are minor differences: 
 
 ## BNF
-
+```
 task ::= sentence
 
 sentence ::= belief | question | goal 
@@ -40,7 +40,7 @@ truth ::= '{ float float '}
 desire ::= '{ float float '}
 
 tense ::= ':|: //indicating "current time"
-
+```
 ## Other
 
 ***Custom truth values*** 
