@@ -1,6 +1,43 @@
 ONA's syntax is mostly compatible with OpenNAR's: https://github.com/opennars/opennars/wiki/Narsese-Grammar-(Input-Output-Format)
 Most of Narsese is supported, but there are minor differences: 
 
+***BNF***
+task ::= sentence
+
+sentence ::= belief | question | goal 
+
+belief ::= statement '. [tense] [truth]
+
+goal ::= statement '! [tense] [desire] 
+
+question ::= statement '? [tense]
+
+statement ::= compound-statement [ copula compound-statement ]
+
+copula ::== '--> | '<-> | '==> | '=/> | '=|>
+
+compound-statement ::= ['!] compound-term [ statement-operator compound-term ] | ['!] statement-operator compound-term compound-term		// Infix and prefix supported
+
+statement-operator ::= '&& | '&/ | '&|
+
+compound-term ::= term [ term-operator term ] | term-operator term term	// Infix and prefix supported
+
+term-operator ::== '& | '| | '- | '~ | '* | '/1 | '/2 | '\1 | '\2
+
+term ::= ['^] word | set | var | ( statement ) | < statement >
+
+set ::= '{ term [term] '} | '[ term [term] ']
+
+var ::= '$ word | '# word | '? word
+
+word ::= { letter | digit | _ | ” | ' }+
+
+truth ::= '{ float float '}
+
+desire ::= '{ float float '}
+
+tense ::= ':|: //indicating "current time"
+
 ***Custom truth values*** 
 
 These are added by appending {0.0 0.9} instead of %0.0;0.9% as we believe this increased the readability.
