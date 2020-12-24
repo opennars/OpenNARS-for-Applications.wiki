@@ -9,7 +9,7 @@ Multiple efficiency considerations were considered for implementing this archite
 
 - **Contiguous memory allocation** Concepts are stored as contiguous memory blocks. This allows concept updates to utilize cache-locality effecively for higher performance in processing.
 
-- **Max-heap based Priority Queue** The Priority Queue is implemented as a bounded Max-Heap structure. This datastructure allow for $O(1)$ access of the highest-ranked element. Also insertion happens in $O(log(n))$ which allows for theoretically optimal $O(n*log(n))$ re-sort.
+- **Max-heap based Priority Queue** The Priority Queue is implemented as a bounded Max-Heap structure. This datastructure allow for `O(1)` access of the highest-ranked element. Also insertion happens in `O(log(n))` which allows for theoretically optimal `O(n*log(n))` re-sort, with `n` being the amount of elements in the datastructure.
 
 - **Multi-threading** Belief selection happens with a parallel OpenMP for-loop, allowing the inference to happen in parallel by multiple threads, with only memory updates being locked to store the results.
 
