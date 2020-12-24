@@ -1,7 +1,7 @@
 Multiple efficiency considerations were considered for implementing this architecture.
 
 
-- **Array-encoded terms** The binary tree corresponding to a Narsese sentence can be encoded in an initially empty array, by putting the root node as entry of position $i=1$. And then, recursively, the left children is put at position $i*2$ and the right childen at position $i*2+1$. This representation, due to locality of the assigned memory region, is more efficient for CPU's than a representation which needs to follow pointers to traverse the tree. It needs more memory though, but memory nowadays is cheap.
+- **Array-encoded terms** The binary tree corresponding to a Narsese sentence can be encoded in an initially empty array, by putting the root node as entry of position `i=1`. And then, recursively, the left children is put at position `i*2` and the right childen at position `i*2+1`. This representation, due to locality of the assigned memory region, is more efficient for CPU's than a representation which needs to follow pointers to traverse the tree. It needs more memory though, but memory nowadays is cheap.
     
 - **Recursion-free unification** Since the terms are layed out in an array, Variable Unification can be implemented with a single traversal through the term arrays to unify. A recursive formulation of unification is more expensive as it depends on unnecessary stack allocations for each recursive call. While traversing, a hashmap of variable assignments is maintained, which lets the unification fail if an inconsistent assignment is made.
 
