@@ -13,5 +13,5 @@ Multiple efficiency considerations were considered for implementing this archite
 
 - **Multi-threading** Belief selection happens with a parallel OpenMP for-loop, allowing the inference to happen in parallel by multiple threads, with only memory updates being locked to store the results.
 
-- **Inference rule code generation** Instead of interpreting inference rules at runtime or hardcoding them with code difficult to maintain, the Narsese parser is utilized to allow for the following inference rule format, established as C-macro: (Premise1, Premise2, |-, Conclusion, TruthFunction). Inference rule code is automatically generated from this description, including complte unrolling of the unification. This allows modern compiler optimization to apply to make the rule matching for the rules more efficient.
+- **Inference rule code generation** Instead of interpreting inference rules at runtime or hardcoding them with code difficult to maintain, the Narsese parser is utilized to allow for the following inference rule format, established as C-macro: `(Premise1, Premise2, |-, Conclusion, TruthFunction)`. Inference rule code is automatically generated from this description, including complte unrolling of the unification. This allows modern compiler optimization to apply to make the rule matching for the rules more efficient.
     
