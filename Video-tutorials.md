@@ -8,6 +8,12 @@ Alternatively, [OpenNARS for Applications: Architecture and Control, direct link
 
 [OpenNARS for Applications: Overview and Evaluation](https://www.youtube.com/watch?v=19h9tCEqu-g&t=2h15m57s)
 
+[OpenNARS for Applications: Obstacle avoidance with robot](https://www.youtube.com/watch?v=k-yfYmmdU7k)
+
+[OpenNARS for Applications: Bottle collect mission with robot](https://www.youtube.com/watch?v=7ZrmIokCm00)
+
+[OpenNARS for Applications: Active Q&A with robot](https://www.youtube.com/watch?v=oYE4UZILLGs)
+
 # Summary playlist / Other: 
 
 [OpenNARS for Applications: Playlist](https://www.youtube.com/playlist?list=PLlj0crbKE4k4lqQmiWZTDB7aS5vJaWOB2)
