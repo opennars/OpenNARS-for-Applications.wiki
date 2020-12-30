@@ -10,7 +10,9 @@ Alternatively, [OpenNARS for Applications: Architecture and Control, direct link
 
 [OpenNARS for Applications: Obstacle avoidance with robot](https://www.youtube.com/watch?v=k-yfYmmdU7k)
 
-[OpenNARS for Applications: Bottle collect mission with robot](https://www.youtube.com/watch?v=7ZrmIokCm00)
+[OpenNARS for Applications: Bottle collect mission with SpongeBot](https://www.youtube.com/watch?v=7ZrmIokCm00)
+
+[OpenNARS for Applications: SpongeBot Grab&Lift mechanism update](https://www.youtube.com/watch?v=zDNv9a0IxTg)
 
 [OpenNARS for Applications: Active Q&A with robot](https://www.youtube.com/watch?v=oYE4UZILLGs)
 
