@@ -2,4 +2,4 @@ QLearner: Q-Learning wrapped into NAR module for procedure learning comparison w
 
 MSC2: Minimal Sensorimotor Component (NAL-7/8 inference rules only, sufficient for procedure learning)
 
-SkipEventsFIFO:extended FIFO which allows to skip events in sequences as well.
+SkipEventsFIFO: extended FIFO which allows to skip events in sequences as well.
