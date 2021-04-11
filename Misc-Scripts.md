@@ -1,7 +1,7 @@
 **Concept filter**
-Allows to filter for the highest k useful concepts:
+Allows to filter for the highest k useful concepts and their beliefs:
 ```
-./NAR shell | python3 concept_usefulness_filter.py 10
+./NAR shell InspectionOnExit < nalfile.nal  | python3 concept_usefulness_filter.py 10
 ```
 
 **Graph export**
