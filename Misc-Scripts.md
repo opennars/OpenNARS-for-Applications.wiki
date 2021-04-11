@@ -1,3 +1,26 @@
+**Concept filter**
+Allows to filter for the highest k useful concepts:
+./NAR shell | python3 concept_usefulness_filter.py 10
+
+
+**Concept filter**
+Allows to filter for the highest k useful concepts:
+```
+./NAR shell | python3 concept_usefulness_filter.py 10
+```
+
+**Graph export**
+Together with the previous it allows to visualize and output the most useful concepts:
+```
+./NAR shell InspectionOnExit < nalfile.nal | python3 concept_usefulness_filter.py 10 | python3 concepts_to_graph.py
+```
+
+**Derivation priority filter**
+Allows to show only derivations above a certain priority threshold:
+```
+./NAR shell | python3 DerivationPriorityFilter.py 0.8
+```
+
 **Python interface**
 The interface file is available in /misc/Python/NAR.py
 From there:
