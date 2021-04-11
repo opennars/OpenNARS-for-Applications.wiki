@@ -1,10 +1,5 @@
 **Concept filter**
 Allows to filter for the highest k useful concepts:
-./NAR shell | python3 concept_usefulness_filter.py 10
-
-
-**Concept filter**
-Allows to filter for the highest k useful concepts:
 ```
 ./NAR shell | python3 concept_usefulness_filter.py 10
 ```
