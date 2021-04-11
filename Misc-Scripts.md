@@ -4,6 +4,16 @@ Allows to filter for the highest k useful concepts and their beliefs:
 ./NAR shell InspectionOnExit < nalfile.nal  | python3 concept_usefulness_filter.py 10
 ```
 
+**Memory export and import in another instance**
+
+Training an instance for 5K steps, then exporting the 5 best concepts:
+
+./NAR pong2 5000 InspectionOnExit | python3 concept_usefulness_filter.py 5 > PongKnowledge
+
+Using this knowledge, the new instance will play perfectly immediately:
+
+./NAR shell pong2 < PongKnowledge
+
 **Graph export**
 Together with the previous it allows to visualize and output the most useful concepts:
 ```
