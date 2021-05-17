@@ -1,6 +1,6 @@
 # A theoretical presentation of the system:
 
-[OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-non-axiomatic-reasoning,-sensorimotor,-artificial-general-intelligence,-general-machine-intelligence,-procedure-learning,-autonomous-agent,-inference-control,-attention-)
+[OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-%E2%80%98opennars-for-applications%E2%80%99-architecture-and-control)
 
 Alternatively, [OpenNARS for Applications: Architecture and Control, direct link](https://www.youtube.com/watch?v=pQIvXO2Zfb0)
 
