@@ -1,6 +1,6 @@
 Welcome to the OpenNARS-for-Applications wiki! First a few references:
 
-**NEW UPDATE: **
+**NEW UPDATE:**
 
 **July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf**
 
