@@ -1,16 +1,16 @@
 # A theoretical presentation of the system:
 
-**Summary presentation and demo:**
+**Summary presentation:**
 
 [![Autonomy through real-time learning and OpenNARS for Applications](https://img.youtube.com/vi/B9SKu7u6G-I/0.jpg)](https://www.youtube.com/watch?v=oyQ250H5owE "Autonomy through real-time learning and OpenNARS for Applications")
-
-[![OpenNARS for Applications v0.8.8: Demos](https://img.youtube.com/vi/oyQ250H5owE/0.jpg)](https://www.youtube.com/watch?v=oyQ250H5owE "OpenNARS for Applications v0.8.8: Demos")
 
 [OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-%E2%80%98opennars-for-applications%E2%80%99-architecture-and-control)
 
 Alternatively, [OpenNARS for Applications: Architecture and Control, direct link](https://www.youtube.com/watch?v=pQIvXO2Zfb0)
 
 # Usage and demo:
+
+[![OpenNARS for Applications v0.8.8: Demos](https://img.youtube.com/vi/oyQ250H5owE/0.jpg)](https://www.youtube.com/watch?v=oyQ250H5owE "OpenNARS for Applications v0.8.8: Demos")
 
 [OpenNARS for Applications: Overview and Evaluation](https://www.youtube.com/watch?v=19h9tCEqu-g&t=2h15m57s)
 
