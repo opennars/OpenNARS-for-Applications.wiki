@@ -1,12 +1,10 @@
-Welcome to the OpenNARS-for-Applications wiki! First a few references:
-
-**NEW UPDATE:**
+Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
 **July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf**
 
 **July 21, 2021, presentation thereof: https://www.youtube.com/watch?v=B9SKu7u6G-I**
 
-A recent comprehensive presentation: https://www.youtube.com/watch?v=RepnwEh_7hU
+A less recent comprehensive presentation: https://www.youtube.com/watch?v=RepnwEh_7hU
 
 Publication: https://github.com/opennars/OpenNARS-for-Applications/releases/download/v0.8.3/ONA_Architecture_and_Control.pdf
 
