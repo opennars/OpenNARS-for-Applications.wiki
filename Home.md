@@ -1,10 +1,10 @@
 Welcome to the OpenNARS-for-Applications wiki! First a few references:
 
-NEW UPDATE: 
+**NEW UPDATE: **
 
-July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf
+**July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf**
 
-July 21, 2021, presentation thereof: https://www.youtube.com/watch?v=B9SKu7u6G-I
+**July 21, 2021, presentation thereof: https://www.youtube.com/watch?v=B9SKu7u6G-I**
 
 A recent comprehensive presentation: https://www.youtube.com/watch?v=RepnwEh_7hU
 
