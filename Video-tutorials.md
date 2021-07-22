@@ -2,7 +2,7 @@
 
 **Summary presentation:**
 
-[![Autonomy through real-time learning and OpenNARS for Applications](https://img.youtube.com/vi/B9SKu7u6G-I/0.jpg)](https://www.youtube.com/watch?v=oyQ250H5owE "Autonomy through real-time learning and OpenNARS for Applications")
+[![Autonomy through real-time learning and OpenNARS for Applications](https://img.youtube.com/vi/B9SKu7u6G-I/0.jpg)](https://www.youtube.com/watch?v=B9SKu7u6G-I "Autonomy through real-time learning and OpenNARS for Applications")
 
 [OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-%E2%80%98opennars-for-applications%E2%80%99-architecture-and-control)
 
