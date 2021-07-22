@@ -4,6 +4,8 @@
 
 [![Autonomy through real-time learning and OpenNARS for Applications](https://img.youtube.com/vi/B9SKu7u6G-I/0.jpg)](https://www.youtube.com/watch?v=B9SKu7u6G-I "Autonomy through real-time learning and OpenNARS for Applications")
 
+[From Machine Learning to Machine Psychology](https://www.youtube.com/watch?v=KW1OxUMEAlA)
+
 [OpenNARS for Applications: Architecture and Control, on underline.io](https://underline.io/lecture/767-%E2%80%98opennars-for-applications%E2%80%99-architecture-and-control)
 
 Alternatively, [OpenNARS for Applications: Architecture and Control, direct link](https://www.youtube.com/watch?v=pQIvXO2Zfb0)
