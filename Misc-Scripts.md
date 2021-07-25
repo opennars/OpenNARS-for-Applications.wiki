@@ -52,3 +52,32 @@ python3 toothbrush_demo.py --iterations 20
 
 **IRC interface** \
 Run via irc_nar.py, needs Python 2.
+
+**English to Narsese**
+
+```python3 english_to_narsese.py | ./NAR shell```
+
+Please see the description at the beginning of the script for more details.
+
+**ConceptNet knowledge channel**
+
+```python3 concept_net_narsese.py | ./NAR shell```
+
+This will query the channel whenever a question is asked to the system.
+It can also be configured to query on belief inputs as well.
+
+And it can be combined with the English to Narsese channel and syntax highlighting:
+
+```python3 english_to_narsese.py EternalOutput | python3 concept_net_narsese.py | ./NAR shell | python3 colorize.py```
+
+whereby EternalOutput makes sure the outputs created by the language channel aren't events but encoded as time-independent knowledge. This can also be controlled at runtime by receiving the *eternal=false / *eternal=true command from STDIN.
+
+**Vision Channel**
+
+Vision based on YOLOv4, as the robot experiment uses, example:
+
+```python3 vision_to_narsese.py | ./NAR shell | python3 colorize.py```
+
+or combined with language input and syntax highlighting:
+
+```python3 english_to_narsese.py | python3 vision_to_narsese.py | ./NAR shell | python3 colorize.py```
