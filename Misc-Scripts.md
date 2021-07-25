@@ -72,6 +72,13 @@ And it can be combined with the English to Narsese channel and syntax highlighti
 
 whereby EternalOutput makes sure the outputs created by the language channel aren't events but encoded as time-independent knowledge. This can also be controlled at runtime by receiving the *eternal=false / *eternal=true command from STDIN.
 
+Example questions about relations present in ConceptNet:
+```
+a cat is an animal?
+whiskers are part of cats?
+cats are made of fur?
+```
+
 **Vision Channel**
 
 Vision based on YOLOv4, as the robot experiment uses, example:
