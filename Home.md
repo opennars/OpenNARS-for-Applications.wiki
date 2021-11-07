@@ -1,5 +1,7 @@
 Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
+**October 17, 2021, ONA presentation at AGI-21 conference's NARS workshop: https://youtu.be/zrC9VA6TKBs?t=22311**
+
 **July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf**
 
 **July 21, 2021, presentation thereof: https://www.youtube.com/watch?v=B9SKu7u6G-I**
