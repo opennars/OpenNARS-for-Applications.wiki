@@ -7,8 +7,11 @@ https://hitechchain.se/iot/yahboom-ros-transbot-robot-tank-with-7-inch-screen-an
 
 Code to let ONA control it: (for now in a gist)
 
-sh basenodes.sh
-alternatively put start_transbot.sh into start utility of Ubuntu.
+`sh basenodes.sh`
+
+to start up necessary ROS nodes, alternatively put start_transbot.sh into start utility of Ubuntu and reboot.
+
 Then:
+
 Run transbot.py in /home/jetson/OpenNARS-for-Applications/misc/Transbot/
 
