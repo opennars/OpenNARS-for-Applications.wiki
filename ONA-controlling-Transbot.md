@@ -5,7 +5,7 @@ Required branch: v0.9.0
 ## Hardware:
 https://hitechchain.se/iot/yahboom-ros-transbot-robot-tank-with-7-inch-screen-and-lidar-depth-camera-for-nvidia-jetson-nano-4gb-b01
 
-## Installation:
+## Software installation:
 First, put the Transbot image on SD card, one can use http://91.203.212.130/TransbotImagePH.zip
 
 or one can follow the instructions in https://docs.google.com/document/d/1gSrAIsHIJB1bMKT3ciKrT2Tn2-HQbN5ieOt0QMg1Ctc/edit?usp=sharing
@@ -26,7 +26,9 @@ remove "-mfpmath=sse -msse2" from BaseFlags in build.sh
 
 `sh setup.sh`
 
-Code to let ONA control it: (for now in a gist)
+## Software execution
+
+First, run
 
 `sh basenodes.sh`
 
@@ -36,3 +38,15 @@ Then:
 
 Run transbot.py in /home/jetson/OpenNARS-for-Applications/misc/Transbot/
 
+Once "//Welcome to ONA-Transbot shell!" appears the ONA Transbot shell is active.
+It accepts Narsese, and has some pre-defined commands as well which can be seen in transbot.py.
+Example:
+*testmission
+*loop
+makes it collect a bottle.
+
+## Software simulation:
+
+Run OpenNARS-for-Applications/misc/Transbot/transbot_simulation.py
+It will allow to use the ONA-Transbot shell with the hardware (sensing and action) abstracted away.
+This interface also allows for easy integration with simulators and visualizers.
