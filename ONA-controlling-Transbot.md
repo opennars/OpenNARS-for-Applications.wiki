@@ -22,7 +22,7 @@ remove "-mfpmath=sse -msse2" from BaseFlags in build.sh
 
 `./build.sh`
 
-`cd OpenNARS-for-Applications/misc/Transbot`
+`cd ./misc/Transbot`
 
 `sh setup.sh`
 
