@@ -41,8 +41,11 @@ Run transbot.py in /home/jetson/OpenNARS-for-Applications/misc/Transbot/
 Once "//Welcome to ONA-Transbot shell!" appears the ONA Transbot shell is active.
 It accepts Narsese, and has some pre-defined commands as well which can be seen in transbot.py.
 Example:
-*testmission
-*loop
+
+`*testmission`
+
+`*loop`
+
 makes it collect a bottle.
 
 ## Software simulation:
