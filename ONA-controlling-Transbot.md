@@ -15,7 +15,9 @@ Also the last step, to fix the ext4 partition in this document is necessary, so 
 Then:
 
 `git clone https://github.com/opennars/OpenNARS-for-Applications`
+
 `cd OpenNARS-for-Applications/misc/Transbot`
+
 `sh setup.sh`
 
 Code to let ONA control it: (for now in a gist)
