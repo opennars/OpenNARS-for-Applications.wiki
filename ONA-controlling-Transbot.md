@@ -16,6 +16,8 @@ Then:
 
 `git clone https://github.com/opennars/OpenNARS-for-Applications`
 
+`git checkout v0.9.0` (this won't be necessary once v0.9.0 will be released)
+
 `cd OpenNARS-for-Applications`
 
 remove "-mfpmath=sse -msse2" from BaseFlags in build.sh
