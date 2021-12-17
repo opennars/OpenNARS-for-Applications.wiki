@@ -48,15 +48,16 @@ Example:
 
 makes it collect a bottle. Alternatively,
 
-'<chair --> [left]>! :|:"
-'<chair --> [left]>! :|:"
+`<chair --> [left]>! :|:`
+
+`<chair --> [left]>! :|:`
 
 will make it remind itself of the location of the chair,
 should it have seen and remembered one it will go back there.
 
 The following asks the system what it sees on the left:
 
-'<?what --> [left]>? :|:
+`<?what --> [left]>? :|:`
 
 Further examples will be added in the future.
 
