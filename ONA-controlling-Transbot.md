@@ -16,6 +16,12 @@ Then:
 
 `git clone https://github.com/opennars/OpenNARS-for-Applications`
 
+`cd OpenNARS-for-Applications`
+
+remove "-mfpmath=sse -msse2" from BaseFlags in build.sh
+
+`./build.sh`
+
 `cd OpenNARS-for-Applications/misc/Transbot`
 
 `sh setup.sh`
