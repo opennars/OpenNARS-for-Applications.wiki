@@ -1,5 +1,7 @@
 Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
+**December 23, 2021, ONA Colab notebook: https://colab.research.google.com/drive/1YSfquCubY6_YnMAJLu8EJMJNZrkp5CIA?usp=sharing**
+
 **October 17, 2021, ONA presentation at AGI-21 conference's NARS workshop: https://youtu.be/zrC9VA6TKBs?t=22311**
 
 **July 16, 2021. PhD thesis: https://github.com/opennars/OpenNARS-for-Applications/files/6832325/Dissertation_PH_Submitted.pdf**
