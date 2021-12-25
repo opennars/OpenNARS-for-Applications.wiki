@@ -68,3 +68,9 @@ Further examples will be added in the future.
 Run OpenNARS-for-Applications/misc/Transbot/transbot_simulation.py
 It will allow to use the ONA-Transbot shell with the hardware (sensing and action) abstracted away.
 This interface also allows for easy integration with simulators and visualizers.
+
+## TODO:
+
+- Add color detection
+
+- Use angle feedback (not just visual) also for the arm motor (not just the gripper) so that it won't drive into the ground.
