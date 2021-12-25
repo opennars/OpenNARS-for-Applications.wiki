@@ -73,4 +73,4 @@ This interface also allows for easy integration with simulators and visualizers.
 
 - Add color detection
 
-- Use angle feedback (not just visual) also for the arm motor (not just the gripper) so that it won't drive into the ground.
+- Use angle feedback (not just visual) also for the arm motor (not just the gripper) so that it will never put the arm into the ground.
