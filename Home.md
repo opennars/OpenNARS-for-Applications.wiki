@@ -1,6 +1,6 @@
 Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
-**v0.9.x functional diagram**
+**July 22, 2022: v0.9.x functional diagram**
 
 ![ONA v0.9.x functional diagram](https://user-images.githubusercontent.com/8284677/180415134-69011224-afe9-4b8e-bef3-ae3968cdca64.png)
 
