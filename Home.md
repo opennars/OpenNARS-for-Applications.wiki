@@ -1,5 +1,9 @@
 Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
+**v0.9.x functional diagram**
+
+![ONA v0.9.x functional diagram](https://user-images.githubusercontent.com/8284677/180415134-69011224-afe9-4b8e-bef3-ae3968cdca64.png)
+
 **March 22, 2022, Intelligence through reasoning (postdoc project): https://www.youtube.com/watch?v=wLftx_srsMI**
 
 **December 23, 2021, ONA Colab notebook: https://colab.research.google.com/drive/1YSfquCubY6_YnMAJLu8EJMJNZrkp5CIA?usp=sharing**
