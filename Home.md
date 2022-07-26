@@ -1,6 +1,10 @@
 Welcome to the OpenNARS-for-Applications wiki! First, a few references:
 
-**July 22, 2022: v0.9.x functional diagram**
+**July 26, 22, 2022: v0.9.x overview and functional diagram**
+
+![ONA v0.9.x overview diagram](https://user-images.githubusercontent.com/8284677/181041442-f497e4b6-5abe-43ac-8ba7-e75152a6b51f.png)
+
+Event providers: sensory channels and motivation module.
 
 ![ONA v0.9.x functional diagram](https://user-images.githubusercontent.com/8284677/180415134-69011224-afe9-4b8e-bef3-ae3968cdca64.png)
 
