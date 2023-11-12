@@ -1,6 +1,6 @@
-cpp: minor code modifications for the ability to compile ONA with C++20 compiler.
+**cpp**: minor code modifications for the ability to compile ONA with C++20 compiler.
 
-portability: removes POSIX dependency altogether, with scripts to compile with C++20 compiler, or to compile to web assembly for execution in browser or on Ipad shell app.
+**portability**: removes POSIX dependency altogether, with scripts to compile with C++20 compiler, or to compile to web assembly for execution in browser or on Ipad shell app.
 
 
 Outdated:
