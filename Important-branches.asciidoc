@@ -1,6 +1,11 @@
-MSC3: Minimal Sensorimotor Component (NAL-7/8 inference rules only, sufficient for procedure learning)
+cpp: minor code modifications for the ability to compile ONA with C++20 compiler.
+
+portability: removes POSIX dependency altogether, with scripts to compile with C++20 compiler, or to compile to web assembly for execution in browser or on Ipad shell app.
+
 
 Outdated:
+
+MSC3: Minimal Sensorimotor Component (NAL-7/8 inference rules only, sufficient for procedure learning) (can be emulated by simply setting SEMANTIC_INFERENCE_NAL_LEVEL=0 in master)
 
 QLearner: Q-Learning wrapped into NAR module for procedure learning comparison without need to alter examples. (This was for dissertation purposes, which compared ONA v0.8.7 with Q-Learning)
 
