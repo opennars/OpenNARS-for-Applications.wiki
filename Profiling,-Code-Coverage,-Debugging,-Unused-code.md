@@ -1,4 +1,4 @@
-## Basic timing of event throughput
+## Basic timing of event throughput in a Q&A stress test:
 
 `time ./NAR shell < ./examples/nal/example1.nal`
 
