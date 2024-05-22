@@ -1,10 +1,16 @@
 ## Basic timing of event throughput
 
-time ./NAR shell < ./examples/nal/example1.nal
-Events in example: 220
-Timing result: 4.73s
-Used CPU: M2 CPU ( Commit 00606f9af2c8431c9ac5f365da415c8bc5b8bf3d )
-Event throughput: ~ 47 events per second on average.
+`time ./NAR shell < ./examples/nal/example1.nal`
+
+**Events in example:** 220
+
+**Timing result:** 4.73s
+
+**Used CPU:** M2 CPU
+
+**Event throughput:** ~ 47 events per second on average.
+
+**Commit:** 00606f9af2c8431c9ac5f365da415c8bc5b8bf3d
 
 ## Profiling:
 
