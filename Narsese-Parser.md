@@ -32,4 +32,4 @@ tested on November 30 with i7 laptop:
 
 ## Implementation
 
-See https://github.com/opennars/OpenNARS-for-Applications/blob/master/src/Encode.c for the current implementation.
+See https://github.com/opennars/OpenNARS-for-Applications/blob/master/src/Narsese.c for the current implementation.
