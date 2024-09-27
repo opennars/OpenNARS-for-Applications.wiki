@@ -23,5 +23,3 @@ https://github.com/Prediction-by-Invention/onars
 **MSC3**: Minimal Sensorimotor Component (NAL-7/8 inference rules only, sufficient for procedure learning) (can be emulated by simply setting SEMANTIC_INFERENCE_NAL_LEVEL=0 in master)
 
 **QLearner**: Q-Learning wrapped into NAR module for procedure learning comparison without need to alter examples. (This was for dissertation purposes, which compared ONA v0.8.7 with Q-Learning)
-
-**Numerics3**: Numerical terms and inductive inference introducing plus/minus functions to describe numeric change, plus numeric argument babbling for operations (experimental)
