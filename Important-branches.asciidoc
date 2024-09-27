@@ -7,10 +7,8 @@
 *Alternative configuration:*
 
 **AniNAL**: ONA configured to learn more effectively from sensorimotor interaction, which related experiments from Comparative Psychology and demo that runs in the browser (utilizing Portability branch): https://github.com/patham9/AniNAL
-
-http://91.203.212.130/AniNAL/demo_complex_continuous_verbal.html
-
-http://91.203.212.130/AniNAL/demo_complex_continuous_shades.html
+Symbol demo: http://91.203.212.130/AniNAL/demo_complex_continuous_verbal.html
+Shape demo: http://91.203.212.130/AniNAL/demo_complex_continuous_shades.html
 
 *Forks:*
 
