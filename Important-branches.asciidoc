@@ -4,6 +4,10 @@
 
 **portability**: removes POSIX dependency altogether, with scripts to compile with C99 or C++20 compiler, or to compile to web assembly for execution in browser or on Ipad shell app.
 
+*Alternative configuration:*
+
+ONA configured to learn more effectively from sensorimotor interaction, which related experiments from Comparative Psychology and demo that runs in the browser (utilizing Portability branch): https://github.com/patham9/AniNAL
+
 *Forks:*
 
 "This is a fork of the ONA code with some small changes, a Python REPL and a Perl based HTTP daemon for querying ONA via REST/JSON." - Seamus Brady:
