@@ -6,7 +6,7 @@
 
 *Forks:*
 
-"This is a fork of the ONA code with some small changes, a Python REPL and a Perl based HTTP daemon for querying ONA via REST/JSON." - Seamus:
+"This is a fork of the ONA code with some small changes, a Python REPL and a Perl based HTTP daemon for querying ONA via REST/JSON." - Seamus Brady:
 
 https://github.com/Prediction-by-Invention/onars
 
