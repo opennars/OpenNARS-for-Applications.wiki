@@ -8,6 +8,10 @@
 
 **AniNAL**: ONA configured to learn more effectively from sensorimotor interaction, which related experiments from Comparative Psychology and demo that runs in the browser (utilizing Portability branch): https://github.com/patham9/AniNAL
 
+http://91.203.212.130/AniNAL/demo_complex_continuous_verbal.html
+
+http://91.203.212.130/AniNAL/demo_complex_continuous_shades.html
+
 *Forks:*
 
 **Onars**: "This is a fork of the ONA code with some small changes, a Python REPL and a Perl based HTTP daemon for querying ONA via REST/JSON." - Seamus Brady:
