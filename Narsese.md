@@ -45,7 +45,7 @@ tense ::= ':|: //indicating "current time"
 
 ***Custom truth values*** 
 
-These are added by appending {0.0 0.9} instead of %0.0;0.9% as we believe this increased the readability.
+These can be added by appending {0.0 0.9} instead of %0.0;0.9% as we believe this increased the readability, however the % version also works.
 
 ***Images***
 
