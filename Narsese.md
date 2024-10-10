@@ -131,4 +131,4 @@ Note: Spaces cannot be omitted.
 
 ***Custom truth values*** 
 
-These can be added by appending {0.0 0.9} or alternatively in the old OpenNARS format %0.0;0.9%.
+These can be added by appending {0.0 0.9} or alternatively in the old OpenNARS format %0.0;0.9%, for frequency 0.0 and confidence 0.9.
