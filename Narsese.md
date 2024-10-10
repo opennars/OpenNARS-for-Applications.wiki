@@ -43,10 +43,6 @@ tense ::= ':|: //indicating "current time"
 ```
 ## Other
 
-***Custom truth values*** 
-
-These can be added by appending {0.0 0.9} instead of %0.0;0.9% as we believe this increased the readability, however the % version also works.
-
 ***Images***
 
 ```(/,rel,_,b)``` has to be written as 
@@ -132,3 +128,7 @@ The ONA parser does not require commas, and doesn't distinguish between < and (,
 ```((a | b) --> M).```
 
 Note: Spaces cannot be omitted.
+
+***Custom truth values*** 
+
+These can be added by appending {0.0 0.9} or alternatively in the old OpenNARS format %0.0;0.9%.
