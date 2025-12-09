@@ -1,4 +1,6 @@
-Welcome to the OpenNARS-for-Applications wiki! First, a few references:
+Welcome to the OpenNARS-for-Applications wiki!
+
+** News: **
 
 **August 27, 2022: Code doc generated with create_doc.py:** http://91.203.212.130/ONA/doc.html
 
