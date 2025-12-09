@@ -2,9 +2,15 @@ Welcome to the OpenNARS-for-Applications wiki!
 
 ## News:
 
+**April 22, 2025: ONA v0.9.3 release: https://github.com/opennars/OpenNARS-for-Applications/releases/tag/v0.9.3
+
+**June 16, 2023: ONA v0.9.2 release: https://github.com/opennars/OpenNARS-for-Applications/releases/tag/v0.9.2
+
 **August 27, 2022: Code doc generated with create_doc.py:** http://91.203.212.130/ONA/doc.html
 
-**July 26, 22, 2022: v0.9.x overview and functional diagram**
+**July 26, 2022: v0.9.x overview and functional diagram**
+
+**June 10, 2022: ONA v0.9.1 release: https://github.com/opennars/OpenNARS-for-Applications/releases/tag/v0.9.1
 
 ![ONA v0.9.x overview diagram](https://user-images.githubusercontent.com/8284677/181041442-f497e4b6-5abe-43ac-8ba7-e75152a6b51f.png)
 
